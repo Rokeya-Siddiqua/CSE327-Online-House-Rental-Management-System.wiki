@@ -1,3 +1,48 @@
+
+Chapter 
+
+1 Introduction
+
+
+1.1  Purpose
+Purpose of Software Requirements Specification (SRS) is to describe the specification and description of ourproject ”Online House Rental Management System”.  This Software Requirements Specification illustrates,in clear terms, the system’s primary uses and required functionality so that the next developers can easilyunderstand what we did and how to change anything if it is required.Our goal of this project to satisfy the needs of rental house owners and general people who want to find theirdesire house easily. As our technology is developing so fast and people are highly attracted with it,we thoughtthat it can be the best platform to serve all around the city. And our city is growing rapidly and it is gettingmore harder for everyone to find the beautiful and planned neighborhoods. So it can be more beneficial foreveryone to a find the desired house by staying at their own place.
+
+
+1.2  Intended Audience
+Online House Rental Management System is a platform where a person can easily find a suitable house withinhis requirements which will be offered by the admin. So we can consider our audience for this software islandlords, tenants and admins. As landlords need to rent their houses so they have to use this platform often.If any Tenant wants to know the available house and the other related information like price, structure ofthe flat, security, location details,they can know through this platform. Lastly we are considering admin asour audience because admin have to control these landlords and tenants information and have to manage the whole software.
+
+
+
+1.3  Intended Use
+This Software Requirements Specification (SRS) is designed for Software Designer, Software Developers, Soft-ware Tester and for Project Manager. Our software is about online house rent so landlords and tenants will mostly use this platform. First of all, we are considering landlord as owner of any house who will give theinformation of his vacant house and information is like design, size, price, facilities, location, security etc.Landlord will upload all the data in this software to rent his/her house. Secondly, tenants are a person whowill search for their desire house. Tenant can search house by their requirement for example he/she can fixedlocation, price, range, which floor he/she wanted to stay, what kind of facility is they looking for etc. Solandlord and tenants are the most intended user in this software.
+Chapter 1: Introduction3
+
+
+
+1.4  Product ScopeHouse Rental Management System is a platform where a person can easily find a suitable house within hisrequirements (Location, Price, Number of bedrooms, Number of Toilets, Common Space etc.).
+
+Users can change the language [Bangla/English] so that they can easily understand.
+After seeing few available houses and knowing about us from ourdemo page, users can register in ourapp with less amount of money and then get membership.
+Users can secure their account by log in, secret questions and privacy over their personal information.
+Users can communicate with the admin through message, email, contact number.
+Users can get help both online [voice assistant, ask questions] and offline [pdf/short video about how todo].
+Users can update/change their information [name, contact number etc.], app background color.
+A tenant can search for house according to his/her needs.
+He will also get notifications about vacancies houses for rent wherever he will be located.
+After seeing the details of the houses, he can like houses and check those from his liked list later.
+He can also decorate the house virtually, view the house in google map, AR view and manually.
+He can contact with the landlord to confirm for rent by sending him [landlord] aninterestedrequest.
+After seeing the information of that tenant, the landlord can confirm/decline his request.
+The tenant can pay all the bills including house rent from this platform through Bkash.
+The tenant can pay his/her bill in any currency.
+The landlord can store all the transaction history of payment of a tenant.
+Admin can send reminders to tenants about upcoming payments and due date. Our app can automati-cally calculate and charge late fees and notify the tenant of late/missed payments.
+The tenant can also complain about anything about his apartment through this app.
+Users can give rating and feedback about our app.
+
+
+
+
 Chapter 3
 
 Requirements
