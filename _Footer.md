@@ -140,25 +140,23 @@ The tenant and the landlord will be able to use the mobile app or the web app. T
 **## 3.1  Functional Requirements [User Story]**
 
 1.As a new user I want to register my account So that, I can get benefited by this app.
+ •Confirmation/Acceptance:
+ –Open the application or website
+ –Click on Registration
+ –Enter all the information
+ –Click onRegister
 
-    •Confirmation/Acceptance:
-        –Open the application or website
-        –Click onRegistration
-        –Enter all the information
-        –Click onRegister
+(a)Success–
+-“Remember me” ticked – store cookie/automatic login next time.
+ –“Remember me” not ticked – force login next time.
 
-   (a)Success–
-        -“Remember me” ticked – store cookie/automatic login next time.
-        –“Remember me” not ticked – force login next time.
+(b)Failure
+–Email not match with regex, show error: Please provide a valid email
+–Password is less than 6 digits, show error: Password must include at least 6 digits time.
+–Any field left blank, show error: All the fields must be filled up
+–User type not selected, default type will be buyer.
 
-   (b)Failure
-       –Email not match with regex, show error: Please provide a valid email
-       –Password is less than 6 digits, show error: Password must include at least 6 digits time.
-       –Any field left blank, show error: All the fields must be filled up
-       –User type not selected, default type will be buyer.
-
-
-2.As a registered user I want to change my password So that,I can keep my account secure.
+2.As a registered user I want to change my password So that, I can keep my account secure.
 •Confirmation/Acceptance:
 –Open the profile tab
 –Click on Setting
