@@ -20,38 +20,38 @@ House Rental Management System is a platform where a person can easily find a su
   * After seeing few available houses and knowing about us from our demo page, users can register in our app with less amount of money and then get 
    membership. 
 
-  Users can secure their account by log in, secret questions and privacy over their personal information. 
+  * Users can secure their account by log in, secret questions and privacy over their personal information. 
 
-  Users can communicate with the admin through message, email, contact number. 
+  * Users can communicate with the admin through message, email, contact number. 
 
-  Users can get help both online [voice assistant, ask questions] and offline [pdf/short video about how to do]. 
+  * Users can get help both online [voice assistant, ask questions] and offline [pdf/short video about how to do]. 
 
-  Users can update/change their information [name, contact number etc.], app background color. 
+  * Users can update/change their information [name, contact number etc.], app background color. 
 
-  A tenant can search for house according to his/her needs. 
+  * A tenant can search for house according to his/her needs. 
 
-  He will also get notifications about vacancies houses for rent wherever he will be located. 
+  * He will also get notifications about vacancies houses for rent wherever he will be located. 
 
-  After seeing the details of the houses, he can like houses and check those from his liked list later. 
+  * After seeing the details of the houses, he can like houses and check those from his liked list later. 
 
-  He can also decorate the house virtually, view the house in google map, AR view and manually. 
+  * He can also decorate the house virtually, view the house in google map, AR view and manually. 
 
-  He can contact with the landlord to confirm for rent by sending him [landlord] an interested request.
+  * He can contact with the landlord to confirm for rent by sending him [landlord] an interested request.
  
-  After seeing the information of that tenant, the landlord can confirm/decline his request. 
+  * After seeing the information of that tenant, the landlord can confirm/decline his request. 
 
-  The tenant can pay all the bills including house rent from this platform through Bkash. 
+  * The tenant can pay all the bills including house rent from this platform through Bkash. 
 
-  The tenant can pay his/her bill in any currency. 
+  * The tenant can pay his/her bill in any currency. 
 
-  The landlord can store all the transaction history of payment of a tenant. 
+  * The landlord can store all the transaction history of payment of a tenant. 
 
-  Admin can send reminders to tenants about upcoming payments and due date. Our app can automatically calculate and charge late fees and notify the 
+  * Admin can send reminders to tenants about upcoming payments and due date. Our app can automatically calculate and charge late fees and notify the 
    tenant of late/missed payments. 
 
-  The tenant can also complain about anything about his apartment through this app.
+  * The tenant can also complain about anything about his apartment through this app.
  
-  Users can give rating and feedback about our app. 
+  * Users can give rating and feedback about our app. 
 
 
 
@@ -103,22 +103,30 @@ The tenant and the landlord will be able to use the mobile app or the web app. T
 
 **Notifications:** Wherever a tenant will be stayed/located, notifications of the vacancies houses for rent in that particular area will be shown. When a tenant searches his requirements through app, the app will also show some suggest houses which can be suitable for him depending on his requirements.
 
-**Communication: **This rental management system app will build a communication between the tenant and the landlord through various medium.
+**Communication:**This rental management system app will build a communication between the tenant and the landlord through various medium.
  
    **Message:** The tenant can message the admin for additional queries about the houses. He can also send message the owner for confirmation of renting.
+
    **Contact number:** The tenant can also contact with the landlord through admin in case of emergency.
+
    **Email:** The tenant can also send an email to the admin for any queries. Live chat: The tenant can also chat with the admin live if he faces any 
               problem in our app and he can also ask for help.
 
+
 **Pay bill:** The tenant can pay all the bills including house rent from this platform. 
+
      **How to pay:** Payment procedure will be given as a pdf to help the tenant. 
-    ** Pay now:** The tenant will pay his rent through Bkash using this app.
+
+     **Pay now:** The tenant will pay his rent through Bkash using this app.
 
 **Change currency:** Tenant can pay their bill in any currency[tk/dollar]. 
-       **How to change: **Change procedure will be given as a pdf to help the tenant. 
+
+       **How to change:**Change procedure will be given as a pdf to help the tenant. 
+
        **Change now:** This will change the currency in tk and show it in Bkash.
 
 **Security:** The first demand of a user is to insure his security. 
+
    1.item The personal information of a user provided by him must be secured [privacy]. 
    2.item The admin must verify the user's information like the given NID, email address valid or not during registration. 
    3.item The user may have face deception from the landlord/tenant [fraud]. So the information provided by the users must be reliable and accurate. The 
