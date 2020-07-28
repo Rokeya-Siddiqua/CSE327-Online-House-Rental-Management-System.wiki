@@ -90,17 +90,22 @@ The tenant and the landlord will be able to use the mobile app or the web app. T
         **Search for internal buttons:** If the user can't find any internal buttons, at first he will query using the search option. 
 
         **Search for houses:** The tenant will search the houses according to his/her needs. The result will be shown via list view in the portal. 
-                   **Location wise:** The tenant can search his house only location wise. 
+                   
+                    **Location wise:** The tenant can search his house only location wise. 
+                             
                               **Residential wise:** The tenant can search his house residential wise [private/apartment/duplex]. 
+                             
                               **Range wise:** The tenant can search his house his range wise. 
+                             
                               **House size wise:** The tenant can search his house house size wise [square/feet or square/meter]. 
+                             
                               **Bedroom number:** The tenant can search his house bedroom number wise.
 
 **Notifications:** Wherever a tenant will be stayed/located, notifications of the vacancies houses for rent in that particular area will be shown. When a tenant searches his requirements through app, the app will also show some suggest houses which can be suitable for him depending on his requirements.
 
 **Communication: **This rental management system app will build a communication between the tenant and the landlord through various medium.
  
-   **  Message:** The tenant can message the admin for additional queries about the houses. He can also send message the owner for confirmation of renting.
+   **Message:** The tenant can message the admin for additional queries about the houses. He can also send message the owner for confirmation of renting.
    **Contact number:** The tenant can also contact with the landlord through admin in case of emergency.
    **Email:** The tenant can also send an email to the admin for any queries. Live chat: The tenant can also chat with the admin live if he faces any 
               problem in our app and he can also ask for help.
