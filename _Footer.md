@@ -242,11 +242,11 @@ The tenant and the landlord will be able to use the mobile app or the web app. T
 
   –Open the application or website
 
-  –Click on Registration
+  –Click on _Registration_
 
   –Enter all the information
 
-  –Click on __Register
+  –Click on _Register_
 
 
 
@@ -274,26 +274,55 @@ The tenant and the landlord will be able to use the mobile app or the web app. T
 
 
 
-2.As a registered user I want to change my password So that, I can keep my account secure.
-•Confirmation/Acceptance:
+
+
+
+**2.** **As a** registered user
+
+ **I want to** change my password 
+
+**So that,** I can keep my account secure.
+
+
+* **Confirmation/Acceptance:**
+
 –Open the profile tab
-–Click on Setting
+
+–Click on _Setting_
+
 –Click on _ChangePassword_
+
 –Enter the new password
+
 –Enter the old password
-–Click on Save
 
-(a)Success
-•“Congratulations!your password has been changed. Thanks!” - pop up will show.
+–Click on _Save_
 
-(b)Failure
+
+**(a)Success**
+
+•“Congratulations!
+
+your password has been changed. Thanks!” - pop up will show.
+
+
+
+**(b)Failure**
+
 •Old password may not match with the given password [now], show error: Please provide your old password correctly.
+
 •New password is less than 6 digits, show error: Password must include at least 6 digits time.
+
 •Any field left blank, show error: All the fields must be filled up
 
 
 
-3.As an ancient user I want to set privacy on my essential personal information So that,I can keep my personal information secure.
+
+**3.** **As an** ancient user 
+
+**I want to** set privacy on my essential personal information 
+
+**So that,** I can keep my personal information secure.
 
 •Confirmation/Acceptance:
 –Open the profile tab
