@@ -166,7 +166,7 @@ The tenant and the landlord will be able to use the mobile app or the web app. T
 
 **Settings:** 
 
-  **Profile:**The personal information like name, address, NID, finger print, contact number etc. of a user will be shown in his/her profile. The users can change/update those.
+  **Profile:** The personal information like name, address, NID, finger print, contact number etc. of a user will be shown in his/her profile. The users can change/update those.
 
   **Privacy:** Some personal information like NID, contact number, finger print etc. of a user can be hide.
 
@@ -209,10 +209,15 @@ The tenant and the landlord will be able to use the mobile app or the web app. T
 
 ## 2.5 Assumptions
  * The users can understand English/Bengali language. 
+
  * The users have latest smart phone/tab. 
+
  * The application will be used mostly on high-end or latest phones as for a few years as the hardware requirement can only be met on those phones. 
+
  * Phones with good camera will be providing the best performance as plane detection depends on the picture quality of the camera. 
+
  * Proper browser should be used for the web app and a stable internet connection is required. 
+
  * Users have some basic ideas of operating this kind of app.
 
 
@@ -232,33 +237,37 @@ The tenant and the landlord will be able to use the mobile app or the web app. T
    **So that,** I can get benefited by this app.
 
 
+
  * **Confirmation/Acceptance:**
 
-  **–** Open the application or website
+  –Open the application or website
 
-  **–** Click on Registration
+  –Click on Registration
 
-  **–** Enter all the information
+  –Enter all the information
 
-  **–** Click on Register
+  –Click on __Register
+
 
 
 **(a)Success**
 
- **-** “Remember me” ticked – store cookie/automatic login next time.
+ -“Remember me” ticked – store cookie/automatic login next time.
 
- **–** “Remember me” not ticked – force login next time.
+ –“Remember me” not ticked – force login next time.
+
 
 
 **(b)Failure**
 
- **–** Email not match with regex, show error: Please provide a valid email
+ –Email not match with regex, show error: Please provide a valid email
 
- **–** Password is less than 6 digits, show error: Password must include at least 6 digits time.
+ –Password is less than 6 digits, show error: Password must include at least 6 digits time.
 
- **–** Any field left blank, show error: All the fields must be filled up.
+ –Any field left blank, show error: All the fields must be filled up.
 
- **–**User type not selected, default type will be buyer.
+ –User type not selected, default type will be buyer.
+
 
 
 
@@ -269,7 +278,7 @@ The tenant and the landlord will be able to use the mobile app or the web app. T
 •Confirmation/Acceptance:
 –Open the profile tab
 –Click on Setting
-–Click on ChangePassword
+–Click on _ChangePassword_
 –Enter the new password
 –Enter the old password
 –Click on Save
