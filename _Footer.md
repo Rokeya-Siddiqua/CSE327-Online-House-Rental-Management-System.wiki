@@ -146,6 +146,7 @@ The tenant and the landlord will be able to use the mobile app or the web app. T
 
 
 
+
 **Help:**
 
     **Online:**
@@ -169,15 +170,17 @@ The tenant and the landlord will be able to use the mobile app or the web app. T
 
   **Privacy:** Some personal information like NID, contact number, finger print etc. of a user can be hide.
 
-  **Color:**The user can also change the background color of the app.
+  **Color:** The user can also change the background color of the app.
 
    **Liked houses:** The houses the tenant liked will be save as a history so that he can find those whenever he wants.
  
 
 
-**Feedback and Ratings:**The user can give his feedback about the app. He can also rate the app.
+**Feedback and Ratings:** The user can give his feedback about the app. He can also rate the app.
+
 
 **Complain:** The users can also complain about anything about his apartment through this app.
+
 
 **Alert notification:** The tenant has to upload all his information and document through this app before 1 month of rent a house.
 
@@ -222,29 +225,45 @@ The tenant and the landlord will be able to use the mobile app or the web app. T
 
 ## 3.1  Functional Requirements [User Story]
 
-1. **As a** new user 
+**1.** **As a** new user 
+
    **I want to** register my account 
+
    **So that,** I can get benefited by this app.
+
 
  * **Confirmation/Acceptance:**
 
- –Open the application or website
+  **–** Open the application or website
 
- –Click on Registration
+  **–** Click on Registration
 
- –Enter all the information
+  **–** Enter all the information
 
- –Click on Register
+  **–** Click on Register
 
-(a)Success–
--“Remember me” ticked – store cookie/automatic login next time.
- –“Remember me” not ticked – force login next time.
 
-(b)Failure
-–Email not match with regex, show error: Please provide a valid email
-–Password is less than 6 digits, show error: Password must include at least 6 digits time.
-–Any field left blank, show error: All the fields must be filled up
-–User type not selected, default type will be buyer.
+**(a)Success**
+
+ **-** “Remember me” ticked – store cookie/automatic login next time.
+
+ **–** “Remember me” not ticked – force login next time.
+
+
+**(b)Failure**
+
+ **–** Email not match with regex, show error: Please provide a valid email
+
+ **–** Password is less than 6 digits, show error: Password must include at least 6 digits time.
+
+ **–** Any field left blank, show error: All the fields must be filled up.
+
+ **–**User type not selected, default type will be buyer.
+
+
+
+
+
 
 2.As a registered user I want to change my password So that, I can keep my account secure.
 •Confirmation/Acceptance:
