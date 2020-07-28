@@ -85,7 +85,7 @@ The tenant and the landlord will be able to use the mobile app or the web app. T
 
 **Registration and log in:** To secure users identity, at first they have to register [name, address, NID, email, contact number, picture, finger print, 2/3 secret questions]. After the registration is completed he/she have to log in again as well as 2 secret questions will be asked for the security purpose. Users can also get a membership by staying with us to get extra privileges.
 
-> **Search:** Search option is the most essential and most useful function for a user. Whenever a user encounters a problem, he can first look for help through it. This way, an user will be able to use the app more effortlessly.
+**Search:** Search option is the most essential and most useful function for a user. Whenever a user encounters a problem, he can first look for help through it. This way, an user will be able to use the app more effortlessly.
 
         **Search for internal buttons:** If the user can't find any internal buttons, at first he will query using the search option. 
 
@@ -222,12 +222,19 @@ The tenant and the landlord will be able to use the mobile app or the web app. T
 
 ## 3.1  Functional Requirements [User Story]
 
-1.As a new user I want to register my account So that, I can get benefited by this app.
- •Confirmation/Acceptance:
+1. **As a** new user 
+   **I want to** register my account 
+   **So that,** I can get benefited by this app.
+
+ * **Confirmation/Acceptance:**
+
  –Open the application or website
+
  –Click on Registration
+
  –Enter all the information
- –Click onRegister
+
+ –Click on Register
 
 (a)Success–
 -“Remember me” ticked – store cookie/automatic login next time.
