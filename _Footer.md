@@ -15,9 +15,9 @@ This Software Requirements Specification (SRS) is designed for Software Designer
 ## 1.4  Product Scope
 House Rental Management System is a platform where a person can easily find a suitable house within his requirements (Location, Price, Number of bedrooms, Number of Toilets, Common Space etc.).
 
-  Users can change the language [Bangla/English] so that they can easily understand. 
+  * Users can change the language [Bangla/English] so that they can easily understand. 
 
-  After seeing few available houses and knowing about us from our demo page, users can register in our app with less amount of money and then get 
+  * After seeing few available houses and knowing about us from our demo page, users can register in our app with less amount of money and then get 
    membership. 
 
   Users can secure their account by log in, secret questions and privacy over their personal information. 
