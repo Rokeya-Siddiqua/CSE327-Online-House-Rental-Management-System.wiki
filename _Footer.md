@@ -72,30 +72,36 @@ The tenant and the landlord will be able to use the mobile app or the web app. T
 
 **Landlord:** The owner of a house [landlord] will upload information about his house [house location, size, private/apartment, bedrooms, bathrooms, garage, contact number, service charge included/not, nearby, pets allowed/not, direction facing, tenant type, preferred visiting time, etc.] through this app which will be stored by the admin. He can also upload the pictures of his appointment through this app so that the tenant can have a visual idea of his [landlord] house. Moreover, after getting an notification from the tenant, the landlord can see the information of the tenant and store all the transaction history of payment of a tenant.
 
-**Tenant: **The tenant will search the house according to his/her needs in the option provided by the app. The result will be shown via list view in the portal. He will also get notifications about vacancies houses for rent wherever he will be stayed. His/her liked houses will be saved in the Liked House list as history. He can also decorate the house virtually, view the house in google map, AR view and manually, contact with the landlord to confirm for rent and give payment using this app.
+**Tenant:** The tenant will search the house according to his/her needs in the option provided by the app. The result will be shown via list view in the portal. He will also get notifications about vacancies houses for rent wherever he will be stayed. His/her liked houses will be saved in the Liked House list as history. He can also decorate the house virtually, view the house in google map, AR view and manually, contact with the landlord to confirm for rent and give payment using this app.
 
-**Admin: **The administrator will take product data from the landlord and store it. The admin will also approve the search request asked by the tenant and display the results of the houses on the portal via list view. The main function of the admin is to only maintain the software and update it in favor of the users whenever necessary.
+**Admin:** The administrator will take product data from the landlord and store it. The admin will also approve the search request asked by the tenant and display the results of the houses on the portal via list view. The main function of the admin is to only maintain the software and update it in favor of the users whenever necessary.
 
 
 ## 2.2 User Needs
 
-**Understandable language: **The user may have problem understanding language [English/Bangla]. For this, the app will be given the option to change the language so that the user can use the app easily.
+**Understandable language:** The user may have problem understanding language [English/Bangla]. For this, the app will be given the option to change the language so that the user can use the app easily.
 
 **Easily understandable app structures:** The app will be arranged in such a way that the users find this app very friendly and usable. For example, if an user wants to do a function but can't find the right tools [buttons] or can't understand how to do that, he may lose interest in the app. That's why the product functions must be heavily user dependent.
 
-**Registration and log in: **To secure users identity, at first they have to register [name, address, NID, email, contact number, picture, finger print, 2/3 secret questions]. After the registration is completed he/she have to log in again as well as 2 secret questions will be asked for the security purpose. Users can also get a membership by staying with us to get extra privileges.
+**Registration and log in:** To secure users identity, at first they have to register [name, address, NID, email, contact number, picture, finger print, 2/3 secret questions]. After the registration is completed he/she have to log in again as well as 2 secret questions will be asked for the security purpose. Users can also get a membership by staying with us to get extra privileges.
 
 **Search:** Search option is the most essential and most useful function for a user. Whenever a user encounters a problem, he can first look for help through it. This way, an user will be able to use the app more effortlessly.
 
-**Search for internal buttons:** If the user can't find any internal buttons, at first he will query using the search option. Search for houses: The tenant will search the houses according to his/her needs. The result will be shown via list view in the portal. Location wise: The tenant can search his house only location wise. Residential wise: The tenant can search his house residential wise [private/apartment/duplex]. Range wise: The tenant can search his house his range wise. House size wise: The tenant can search his house house size wise [square/feet or square/meter]. Bedroom number: The tenant can search his house bedroom number wise.
+        **Search for internal buttons:** If the user can't find any internal buttons, at first he will query using the search option. 
+
+        **Search for houses:** The tenant will search the houses according to his/her needs. The result will be shown via list view in the portal. 
+                   **Location wise:** The tenant can search his house only location wise. 
+                              **Residential wise:** The tenant can search his house residential wise [private/apartment/duplex]. 
+                              **Range wise:** The tenant can search his house his range wise. 
+                              **House size wise:** The tenant can search his house house size wise [square/feet or square/meter]. 
+                              **Bedroom number:** The tenant can search his house bedroom number wise.
 
 **Notifications:** Wherever a tenant will be stayed/located, notifications of the vacancies houses for rent in that particular area will be shown. When a tenant searches his requirements through app, the app will also show some suggest houses which can be suitable for him depending on his requirements.
 
 **Communication: **This rental management system app will build a communication between the tenant and the landlord through various medium.
  
- **  Message: 
-          **The tenant can message the admin for additional queries about the houses. He can also send message the owner for confirmation of renting.
-   **Contact number: **The tenant can also contact with the landlord through admin in case of emergency.
+   **  Message:** The tenant can message the admin for additional queries about the houses. He can also send message the owner for confirmation of renting.
+   **Contact number:** The tenant can also contact with the landlord through admin in case of emergency.
    **Email:** The tenant can also send an email to the admin for any queries. Live chat: The tenant can also chat with the admin live if he faces any 
               problem in our app and he can also ask for help.
 
