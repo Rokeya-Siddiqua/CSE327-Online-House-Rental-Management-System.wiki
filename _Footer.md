@@ -341,7 +341,7 @@ your password has been changed. Thanks!” - pop up will show.
 •Change has been successful - pop up will show.
 
 
-(b)Failure
+**(b)Failure**
 
 •Some fields can’t be hide, show error: You can’t hide this information. Please select another one.
 
@@ -481,7 +481,7 @@ your password has been changed. Thanks!” - pop up will show.
 
 –Select the house
 
-–Click on ViewDetails
+–Click on _ViewDetails_
 
 
 
@@ -523,7 +523,7 @@ your password has been changed. Thanks!” - pop up will show.
 
 
 
-**(a)Failure:**
+**(b)Failure:**
 
 •Invalid address, show error: Couldn’t connect to server, please check your internet connection and try again later.
 
@@ -550,7 +550,7 @@ your password has been changed. Thanks!” - pop up will show.
 •Result will be shown
 
 
-**(a)Failure:**
+**(b)Failure:**
 
 •Weak internet, show error: please check your internet connection and try again later.
 
@@ -558,7 +558,7 @@ your password has been changed. Thanks!” - pop up will show.
 
 **6. As a** user as a satisfied tenant 
 
-**I want to rate this app 
+**I want to** rate this app 
 
 **So that,** others can know more about this and get their desire home.
 
