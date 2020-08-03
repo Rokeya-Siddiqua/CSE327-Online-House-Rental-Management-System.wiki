@@ -225,7 +225,7 @@ The tenant and the landlord will be able to use the mobile app or the web app. T
 # Chapter 3
 
 
-# Requirements**
+# Requirements
 
 
 ## 3.1  Functional Requirements [User Story]
@@ -267,11 +267,6 @@ The tenant and the landlord will be able to use the mobile app or the web app. T
  –Any field left blank, show error: All the fields must be filled up.
 
  –User type not selected, default type will be buyer.
-
-
-
-
-
 
 
 
@@ -324,188 +319,359 @@ your password has been changed. Thanks!” - pop up will show.
 
 **So that,** I can keep my personal information secure.
 
-•Confirmation/Acceptance:
-–Open the profile tab
-–Click onSetting
-–Choose the information you want to hide
-–Click onPrivacy
-–Set privacy as only me
-–Click on Save
 
-(a)Success
+* **Confirmation/Acceptance:**
+
+–Open the profile tab
+
+–Click on _Setting_
+
+–Choose the information you want to hide
+
+–Click on _Privacy_
+
+–Set privacy as only me
+
+–Click on _Save_
+
+
+
+**(a)Success**
+
 •Change has been successful - pop up will show.
 
+
 (b)Failure
+
 •Some fields can’t be hide, show error: You can’t hide this information. Please select another one.
+
 •Any field left blank, show error: All the fields must be filled up
 
 
 
 
-4.As a user I want to get a receipt of money transaction So that,I can insure that the payment process is reliable and protected.
 
-•Confirmation/Acceptance:
-–Open the PayNow option
-–Click onBkash
+**4. As a** user 
+
+**I want to** get a receipt of money transaction 
+
+**So that,** I can insure that the payment process is reliable and protected.
+
+
+* **Confirmation/Acceptance:**
+
+–Open the _PayNow_ option
+
+–Click on _Bkash_
+
 –Enter your Bkash ID
+
 –Enter the amount
+
 –Enter your password
-–Press and hold onSend money
+
+–Press and hold on Send money
+
 –Transaction receipt will be shown
 
-(a)Success
+
+
+**(a)Success**
+
 •Money transaction has been successful - pop up will show.
+
 –A receipt will show with a option if the user wants to print it or not.
 
-(b)Failure
+
+
+**(b)Failure**
+
 •Invalid Bkash ID / password, show error: Please check your Bkash ID/password again.
+
 •Internet connection lost, show error: Please check your internet connection.
+
 •Any field left blank, show error: All the fields must be filled up.
 
 
 
 
 
-3.1.1  Tenant perspective
+## 3.1.1  Tenant perspective
 
 
-1.As a user I want to search for house So that,I can easily find my favorite house with location.
+**1. As a** user 
 
-*Small Sub User Story:As a registered tenant I want to be recommended houses So that, I can easilyfind my intended house with my given location.
+**I want to** search for house 
 
-•Confirmation/Acceptance:
+**So that,** I can easily find my favorite house with location.
+
+
+
+* **Small Sub User Story:** As a registered tenant I want to be recommended houses So that, I can easily find my intended house with my given location.
+
+
+* **Confirmation/Acceptance:**
+
 –Open the home page
-–Click onTenant–Enter the location in the search option–Click onSearch
 
-(a)Success
+–Click on _Tenant_
+
+–Enter the location in the search option
+
+–Click on _Search_
+
+
+
+**(a)Success**
+
 •Results will be shown via list view in the portal.
 
-(b)Failure
+
+**(b)Failure**
+
 •Invalid location, show error: Please enter the location again.
+
 •Search field left blank, show error: The field must be filled up.
 
 
 
-2.As a user as tenant I want to see the houses in AR view So that,I can see the product in real time with the camera of the mobile app.
+**2. As a** user as tenant 
 
-•Confirmation/Acceptance:
-–Open the tenant page–Open the house view details page
-–Click on ARview
+**I want to** see the houses in AR view 
+
+**So that,** I can see the product in real time with the camera of the mobile app.
+
+
+
+* **Confirmation/Acceptance:**
+
+–Open the tenant page
+
+–Open the house view details page
+
+–Click on _ARview_
+
 –Exit from the view
 
-(a)Success
+
+
+**(a)Success**
+
 •House will be shown as AR view.
 
-(b)Failure
+
+**(b)Failure**
+
 •Not enough light, show error: The environment doesn’t have enough light to find a surface.Please wait till environment changes, before showing the product.
+
 •Internet connection lost, show error: Please check your internet connection.
 
 
 
 
-3.As a user as tenant I want to get the details of the house So that,I can get some idea about that house.
+**3. As a** user as tenant 
 
-•Confirmation/Acceptance:
-–Select the house–Click on ViewDetails
+**I want to** get the details of the house 
 
-(a)Success
+**So that,** I can get some idea about that house.
+
+
+
+* **Confirmation/Acceptance:**
+
+–Select the house
+
+–Click on ViewDetails
+
+
+
+**(a)Success**
+
 •Detailed information of that house will be shown.
 
-(b)Failure
-•House details not downloaded in time limit of 30 seconds, show error: Couldn’t connect to server, please check your internet connection and try again later. Appear Retry button.
+
+
+**(b)Failure**
+
+•House details not downloaded in time limit of 30 seconds, show error: Couldn’t connect to server, please check your internet connection and try again later. 
+
+-Appear Retry button.
 
 
 
 
-4.As a user i want to discuss with other people which location is good for living So that,I can get nearer hospital facilities and can educate my children by admitting into good school.
+**4. As a** user 
 
-•Confirmation/Acceptance:
+**I want to** discuss with other people which location is good for living 
+
+**So that,** I can get nearer hospital facilities and can educate my children by admitting into good school.
+
+
+
+* **Confirmation/Acceptance:**
+
 –Open the home page
-–Enter the location
-–Click on Search
 
-(a)Success:
+–Enter the location
+
+–Click on _Search_
+
+
+**(a)Success:**
+
 •Result will be shown
 
-(a)Failure:
+
+
+**(a)Failure:**
+
 •Invalid address, show error: Couldn’t connect to server, please check your internet connection and try again later.
 
 
 
-5.As a user as a tenant i want to decorate my home So that,my house looks good and organised.
 
-•Confirmation/Acceptance:
+**5. As a** user as a tenant 
+
+**I want to** decorate my home 
+
+**So that,** my house looks good and organised.
+
+
+
+* **Confirmation/Acceptance:**
+
 –Open the house details page
-–Click on Decorate
 
-(a)Success:
+–Click on _Decorate_
+
+
+**(a)Success:**
+
 •Result will be shown
-(a)Failure:
+
+
+**(a)Failure:**
+
 •Weak internet, show error: please check your internet connection and try again later.
 
 
 
-6.As a user as a satisfied tenant i want to rate this app So that,others can know more about this and get their desire home.
+**6. As a** user as a satisfied tenant 
 
-•Confirmation/Acceptance:
+**I want to rate this app 
+
+**So that,** others can know more about this and get their desire home.
+
+
+
+* **Confirmation/Acceptance:**
+
 –Open the demo page
-–Click on Rate
-–Click on Enter
 
-(a)Success:
+–Click on _Rate_
+
+–Click on _Enter_
+
+
+
+**(a)Success:**
+
 •Rating is completed
 
-(a)Failure:
+
+
+**(b)Failure:**
+
 •Invalid source, show error: Please log in first.
 
 
 
 
-7.As a user as tenant I want to convert dollar into tk So that,I can see how much i have to pay.
+**7. As a** user as tenant 
 
-•Confirmation/Acceptance:
+**I want to** convert dollar into tk 
+
+**So that,** I can see how much i have to pay.
+
+
+
+* **Confirmation/Acceptance:**
+
 –Open the tenant page
+
 –Enter the rent in dollar
-–Click on Convert
+
+–Click on _Convert_
+
 –Exit
 
-(a)Success:
+
+
+**(a)Success:**
+
 •Converted Successfully
 
-(a)Failure:
+**(b)Failure:**
+
 •Could not convert, show error: Please choose the proper currency.
 
 
 
-8.As a user as tenant I want to get a membership card So that,I can get all the privileges.
+**8. As a** user as tenant 
 
-•Confirmation/Acceptance:
+**I want to** get a membership card 
+
+**So that,** I can get all the privileges.
+
+
+
+* **Confirmation/Acceptance:**
+
 –Open the login page
-–Click on Membership
+
+–Click on _Membership_
+
 –Exit
 
-(a)Success:
+
+**(a)Success:**
+
 •Successfully become a member
 
-(a)Failure:
+
+**(a)Failure:**
+
 •Invalid source, show error: Please try again.
 
 
 
 
 
-9.As a user i want to see a flat which is faced in south So that,I can get proper sun light and fresh air.
+**9. As a** user 
 
-•Confirmation/Acceptance:
+**I want to** see a flat which is faced in south 
+
+**So that,** I can get proper sun light and fresh air.
+
+
+* **Confirmation/Acceptance:**
+
 –Open the home page
+
 –Enter the location
-–Click on Search
+
+–Click on _Search_
+
 –exit
 
-(a)Success:
+
+
+**(a)Success:**
+
 •Result will be shown
 
-(a)Failure:
+**(b)Failure:**
+
 •Invalid address, show error: The house you are looking are not available in this region please enter the address again.
 
 
