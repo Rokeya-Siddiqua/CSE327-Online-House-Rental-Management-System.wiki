@@ -639,7 +639,7 @@ your password has been changed. Thanks!” - pop up will show.
 •Successfully become a member
 
 
-**(a)Failure:**
+**(b)Failure:**
 
 •Invalid source, show error: Please try again.
 
@@ -680,64 +680,116 @@ your password has been changed. Thanks!” - pop up will show.
 
 
 
-3.1.2  Landlord perspective
+## 3.1.2  Landlord perspective
 
-1.As a user as landlord i want to send reminders to tenants about upcoming payments and due date So that,it can automatically calculate and charge late fees and notify the tenant of late/missed payments.
+**1. As a** user as landlord 
 
-•Confirmation/Acceptance:
+**I want to** send reminders to tenants about upcoming payments and due date 
+
+**So that,** it can automatically calculate and charge late fees and notify the tenant of late/missed payments.
+
+
+
+* **Confirmation/Acceptance:**
+
 –Open the reminder page
-–Click on Reminder
+
+–Click on _Reminder_
+
 –exit
 
-(a)Success
+
+**(a)Success**
+
 •Successfully send alert message.
 
-(b)Failure
+
+**(b)Failure**
+
 •Weak internet connection, show error: Please check your internet connection and try again.
 
 
 
-2.As a user as landlord i want to show some new flats which is in minimum range So that,any family can afford it.
+**2. As a** user as landlord 
 
-•Confirmation/Acceptance:
+**I want to** show some new flats which is in minimum range 
+
+**So that,** any family can afford it.
+
+
+* **Confirmation/Acceptance:**
+
 –Open the tenant page
+
 –Enter the range
-–Click on Search
+
+–Click on _Search_
+
 –exit
 
-(a)Success
+
+**(a)Success**
+
 •Result will be shown.
 
-(b)Failure
+
+**(b)Failure**
+
 •Invalid range, show error: Please try again.
 
 
-3.As a user as a landlord I want to verify some information of tenants So that,I can prevent my land from crime and ensure the security.
 
-•Confirmation/Acceptance:
-–Open the interested requested from tenant
-–Click on Confirm or Decline
+**3. As a** user as a landlord 
+
+**I want to** verify some information of tenants 
+
+**So that,** I can prevent my land from crime and ensure the security.
+
+
+* **Confirmation/Acceptance:**
+
+–Open the interested request from tenant
+
+–Click on _Confirm_ or _Decline_
+
 –exit
 
-(a)Success
+
+**(a)Success**
+
 •Successfully verified.
 
-(b)Failure
+
+**(b)Failure**
+
 •Invalid result, show error: Could not verified and Please try again.
 
 
 
-4.As a user as a landlord i want to give my land to any married couple or a family So that, strangers can not access my land unnecessarily.
+**4. As a** user as a landlord 
 
-•Confirmation/Acceptance:
-–Open the interested requested from tenant
-–If the tenant type matched Click on Confirm else Decline
+**I want to** give my land to any married couple or a family 
+
+**So that,** strangers can not access my land unnecessarily.
+
+
+
+* **Confirmation/Acceptance:**
+
+–Open the interested request from tenant
+
+–If the tenant type matched Click on _Confirm_ else _Decline_
+
 –exit
 
-(a)Success
+
+**(a)Success**
+
 •Command successful.
 
-(b)Failure
+
+**(b)Failure**
+
 •Not successful, show error: Please try again.
 
 
@@ -745,58 +797,107 @@ your password has been changed. Thanks!” - pop up will show.
 
 
 
-3.1.3  Admin perspective
+## 3.1.3  Admin perspective
 
-1.As an admin I want to view the admin dashboard So that, I can update some records if necessary.
+**1. As an** admin 
 
-•Confirmation/Acceptance:
+**I want to** view the admin dashboard 
+
+**So that,** I can update some records if necessary.
+
+
+* **Confirmation/Acceptance:**
+
 –Change order status
+
 –View order details
+
 –Check for any complain
-–Click on Save
+
+–Click on _Save_
+
 –Exit that page
 
-(a)Success
+
+**(a)Success**
+
 •Updated successfully.
 
-(b)Failure
+
+**(b)Failure**
+
 •No order to view.
 
 
-2.As an admin I want to view the category menu So that, I can add new, remove or edit existing categories if necessary.
+**2. As an** admin 
 
-•Confirmation/Acceptance:
+**I want to** view the category menu 
+
+**So that,** I can add new, remove or edit existing categories if necessary.
+
+
+* **Confirmation/Acceptance:**
+
 –Create a new category
+
 –Edit existing category
+
 –Remove existing category
-–Click on Save
+
+–Click on _Save_
+
 –Exit that page
 
-(a)Success
+
+**(a)Success**
+
 •Updated successfully.
 
-(b)Failure
+
+**(b)Failure**
+
 •No category to edit/delete
+
 •Category Limit reached, no more category can be added.
 
 
-3.As an admin I want to view the product menu So that,I can add new, remove or edit existing products if needed.
 
-•Confirmation/Acceptance:
+**3. As an** admin 
+
+**I want to** view the product menu 
+
+**So that,** I can add new, remove or edit existing products if needed.
+
+
+* **Confirmation/Acceptance:**
+
 –Create a new Product
-–Edit existing Product
-–Remove existing Product
-–Add product description
-–Add 2D images of the product
-–Click on Save–Exit that page
 
-(a)Success
+–Edit existing Product
+
+–Remove existing Product
+
+–Add product description
+
+–Add 2D images of the product
+
+–Click on Save
+
+–Exit that page
+
+
+**(a)Success**
+
 •Updated successfully.
 
-(b)Failure
+**(b)Failure**
+
 •No product to edit/delete
+
 •Product capacity reached: no more products can be added!
+
 •Invalid file uploaded for 2D image: Please upload a valid file!
+
 •File size too big: File is too large to upload
 
 
@@ -804,12 +905,13 @@ your password has been changed. Thanks!” - pop up will show.
 
 
 
-Non Functional Requirements
+# Non Functional Requirements
 
-Performance Requirements
+## Performance Requirements
+
 The requirements in this section provide a detailed specification of the user interaction with the software and measurements placed on the system performance.
  
-Prominent search feature}
+* **Prominent search feature**
 
 TITLE: Prominent search feature
 
@@ -818,7 +920,7 @@ OVERVIEW: The search feature should be prominent and easy to find for the user.
 PURPOSE: In order to for a user to find the search feature easily.
 
 
-Usage of the search feature
+* **Usage of the search feature**
 
 TITLE: Usage of the search feature
 
@@ -827,7 +929,8 @@ OVERVIEW: The different search options should be evident, simple and easy to und
 PURPOSE: In order to for a user to perform a search easily.
 
 
-Usage of the result in the list view
+* **Usage of the result in the list view**
+
 TITLE: Usage of the result in the list view
 
 OVERVIEW: The results displayed in the list view should be user friendly and easy to understand. Selecting an element in the result list should only take one click.
@@ -835,7 +938,8 @@ OVERVIEW: The results displayed in the list view should be user friendly and eas
 PURPOSE: In order to for a user to use the list view easily.
 
 
-The reliable accuracy of the information
+* **The reliable accuracy of the information**
+
 TITTLE: The reliable accuracy of the information
 
 OVERVIEW: All of the provided information by the system must be accurate, reliable and trustworthy to the users. 
@@ -843,7 +947,8 @@ OVERVIEW: All of the provided information by the system must be accurate, reliab
 PURPOSE: In order to for a user to have faith in our system and get accurate information.
 
 
-Response time
+* **Response time**
+
 TAG: Response Time
 
 GIST: The fastness of the search
@@ -852,12 +957,13 @@ SCALE: The response time of a search
 
 METER: Measurements obtained from 1000 searches during testing.
 
-MUST: No more than 2 seconds 100 perecnt of the time.
+MUST: No more than 2 seconds 100% of the time.
 
-WISH: No more than 1 second 100 percent of the time.
+WISH: No more than 1 second 100% of the time.
 
 
-System dependability
+* **System dependability**
+
 TAG: System Dependability
 
 GIST: The fault tolerance of the system.
@@ -870,37 +976,53 @@ MUST: 100 percent of the time.
 
 
 
-Safety Requirements
-To ensure no data is lost in case the user decides to change devices or if the user's device is extensively damaged all data will be stored in cloud storages. This will allow safe storage and easy accessibility from anywhere.
+## Safety Requirements
 
-Security Requirements
+To ensure no data is lost in case the user decides to change devices or if the user's device is extensively damaged all data will be stored in cloud storage. This will allow safe storage and easy accessibility from anywhere.
+
+
+## Security Requirements
+
 The System shall not disclose any personal information about the users. The Application shall not grant access to an unauthorized user and the Application shall not communicate with any other devices or servers while in use by the user.
 
-Software Quality Attributes
+## Software Quality Attributes
+
 The requirements in this section specify the required reliability, availability, and maintainability of the software system.
 
-Business Rules
+
+## Business Rules
+
 The system will have two different editions based on the business models.
 
-Freemium : 
+* **Freemium :**
+ 
 This version of the app which will be available for the general masses will contain all the basic features described above. This specific version will also contain advertisement in forms of banners or short video clips. User will be able to remove advertisement buy purchasing the add free subscription which will be offered after successful registration to the app.
 
-Enterprise edition:
+* **Enterprise edition:**
+
 This version will be designed specifically for small or large scale businesses and will be subscription based. In addition to the basic features the version will provide extra features such as multiple user access, finance analytics etc.
 
-Appendices
 
-Appendix A
-Glossary
-API: Application Protocol Interface. This is the part of a program that lets other programs or services interact with the data in the former and viceversa.
 
-Framework: It is like the base of a program that provides generic functionality but can be custom built for specific purposes.
+# Appendices
 
-Backend: The part of an app service that works behind the scenes away from the user's device, usually in the cloud (server computer owned by the company)
+# Appendix A
 
-Proprietary: Owned by that particular company/person etc.
+# Glossary
 
-Analysis Models
+**API:** Application Protocol Interface. This is the part of a program that lets other programs or services interact with the data in the former and viceversa.
+
+**Framework:** It is like the base of a program that provides generic functionality but can be custom built for specific purposes.
+
+**Backend:** The part of an app service that works behind the scenes away from the user's device, usually in the cloud (server computer owned by the company)
+
+**Proprietary:** Owned by that particular company/person etc.
+
+
+# Appendix B
+
+# Analysis Models
+
 We plan to include class diagrams after the prototype is finished.
 
 
