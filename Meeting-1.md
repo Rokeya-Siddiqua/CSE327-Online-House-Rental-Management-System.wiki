@@ -1,19 +1,19 @@
-## Date/Location: 5-8-2020, through Google meeting
+### Date/Location: 5-8-2020, through Google meeting
 
-## Attendees: Rokeya Siddiqua (RS), Nusrat Islam (NI)
+### Attendees: Rokeya Siddiqua (RS), Nusrat Islam (NI)
 
-## Takes: Rokeya Siddiqua (RS)
+### Takes: Rokeya Siddiqua (RS)
 
-## Start Time: [04:30pm]
+### Start Time: [04:30pm]
 
-## End Time: [05:30pm]
+### End Time: [05:30pm]
 
-## Topic: Online House Rental Management System
+### Topic: Online House Rental Management System
 
 
 
 # Decisions
-# ==============
+ ==============
 
 * At first draw the Unified Modeling Language (UML).
 
@@ -29,7 +29,7 @@
 
 
 ## Actions
-# ===========
+ ===========
 
 * 1. Draw the Unified Modeling Language (UML).
 
@@ -48,7 +48,9 @@
 
 
 
-## Action	    ## Allocated team member(s)   	## deadline
+## Action    Allocated team member(s)    
+***
+deadline
 Action-1	NI              	20/08/2020
 
 Action-2	RS	                30/08/2019
