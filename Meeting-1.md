@@ -13,6 +13,8 @@
 ### End Time: [05:30pm]
 
 ### Topic: Online House Rental Management System
+***
+
 
 
 
@@ -34,7 +36,8 @@
 
 
 ## Actions
- ===========
+***
+
 
 * 1. Draw the Unified Modeling Language (UML).
 
@@ -53,9 +56,9 @@
 
 
 
-## Action    Allocated team member(s)    
+## Action    Allocated team member(s)    deadline
 ***
-deadline
+
 Action-1	NI              	20/08/2020
 
 Action-2	RS	                30/08/2019
