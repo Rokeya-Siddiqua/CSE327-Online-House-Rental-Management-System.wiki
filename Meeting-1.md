@@ -17,7 +17,8 @@
 
 
 # Decisions
- ==============
+***
+
 
 * At first draw the Unified Modeling Language (UML).
 
