@@ -1,3 +1,7 @@
+[Meeting 1 drive link](https://drive.google.com/file/d/1NVqi7aphJGmEFZrZMa2fpk1o1uAqINIF/view?usp=sharing)
+
+![Screenshot drive link](https://drive.google.com/file/d/1SR0SVn0TyJl0PLAMVljGrJbGUms3vC4a/view?usp=sharing)
+
 ### Date/Location: 5-8-2020, through Google meeting
 
 ### Attendees: Rokeya Siddiqua (RS), Nusrat Islam (NI)
