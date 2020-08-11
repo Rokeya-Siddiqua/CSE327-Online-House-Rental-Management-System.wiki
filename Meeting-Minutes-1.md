@@ -61,7 +61,7 @@
 
 
 
-**Action**--------**Allocated team member(s)**-----------------**deadline**
+**Action**--------**Allocated team member(s)**----------------------**deadline**
 
 Action-1---------------------NI---------------------------------20/08/2020
 
