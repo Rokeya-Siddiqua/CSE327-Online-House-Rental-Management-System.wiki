@@ -61,13 +61,13 @@
 
 
 
-| **Action** | **Allocated team member(s)** | **deadline **|
+| **Action** | **Allocated team member(s)** | **Deadline**|
 | -------- | ------ | ---------- |
-| Action-1 | NI | 16/08/2020 |
-| Action-2 | RS | 16/08/2019 |
-| Action-3 | RS, NI | 16/08/2020 |
-| Action-4 | RS, NI | 10/09/2020 |
-| Action-5 | RS, NI | 10/09/2020 |
+| Action-1 |       NI      | 16/08/2020 |
+| Action-2 |       RS      | 16/08/2019 |
+| Action-3 |     RS, NI    | 16/08/2020 |
+| Action-4 |     RS, NI    | 10/09/2020 |
+| Action-5 |     RS, NI    | 10/09/2020 |
 
 ***
 
