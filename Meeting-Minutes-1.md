@@ -43,15 +43,15 @@
 ***
 
 
-* 1. Draw the Unified Modeling Language (UML).
+1. Draw the Unified Modeling Language (UML).
 
-* 2. Draw the Use Case Diagram.
+2. Draw the Use Case Diagram.
 
-* 3. Update meetings in slack and Trello.
+3. Update meetings in slack and Trello.
 
-* 4. Writing Coding Standards.
+4. Writing Coding Standards.
 
-* 5. Upload Coding Standards in wiki.
+5. Upload Coding Standards in wiki.
 ***
 
 
@@ -72,5 +72,9 @@ Action-3-------------------RS, NI-------------------------------30/08/2020
 Action-4-------------------RS, NI-------------------------------10/09/2020
 
 Action-5-------------------RS, NI-------------------------------10/09/2020
+
+
+***
+
 
 
