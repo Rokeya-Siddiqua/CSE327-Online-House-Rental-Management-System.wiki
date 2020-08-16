@@ -190,7 +190,39 @@
 
 ***
 
+##  TITLE:  Feedback
 
+##  ACTOR: User ( Landlord , tenant)
+
+## SCENARIO/DESCRIPTION:
+
+**1.** A satisfied tenant found a beautiful house and neighborhood, so he give a feedback through a comment. 
+
+**2.** Admin stored the feedback comment in the database and replied with a thankful massage.
+
+**3.** A Landlord gets his/her desire tenants, so she give a feedback by rating “Best”. 
+
+## EXCEPTION:
+
+**1.** Feedback comment not sent.
+
+**2.** No database connection.
+
+## PRE CONDITION:
+
+**1.** User needs an internet connection to rate the app.
+
+**2.** User needs an email address or account to comment.
+
+## POST CONDITION:
+
+**1.** Successful: Feedback is recorded successfully, Thanks for staying with us.
+
+**2.** Unsuccessful: Feedback is not sent showing error massage.
+
+**3.** Exception: Stay in same page if possible or try again.
+
+***
 
 ## TITLE:  View dashboard
 
