@@ -107,7 +107,45 @@
 **3.** Exception: Stay in same page if possible.
 
 ***
+## USE CASE TITLE:  Help
 
+## ACTOR: User ( Landlord , tenant)
+
+## SCENARIO/DESCRIPTION:
+
+**1.** A new registered tenant could not find the home page, so he/she ask questions to how he/she can navigate the home page. 
+
+**2.** Admin provide user all the steps to navigate the home page. 
+
+**3.** Admin provide online and offline tutorial to help users. 
+
+**4.**	An old tenant is not familiar with the smart devices so he/she used voice assistant to register account and login.
+
+**5.**	User doesn’t have good internet connection, so he/she download the tutorial pdf/slideshow to use the app nicely.
+
+**6.**	User doesn’t like to reading material, so he/she download the short tutorial videos to get idea about the app.
+
+## EXCEPTION:
+
+**1.** Required page not found.
+
+**2.** Database is not updated with proper information regarding “HELP”.
+
+**3.** No internet connection.
+
+## PRE CONDITION:
+
+**1.**User has to have a good internet connection to search and ask questions and to download materials(pdf/slideshow/shot videos) .
+
+## POST CONDITION:
+
+**1.** Successful: User have found information successfully.
+
+**2.** Unsuccessful: Stay in same page showing error massage.
+
+**3.** Exception: Stay in same page if possible.
+
+***
 
 
 ## TITLE:  View dashboard
