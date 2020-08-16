@@ -25,11 +25,11 @@
 
 **3.** No database connection.
 
-##PRE CONDITION:
+## PRE CONDITION:
 
 **1.** User has to have a registered account.
 
-##POST CONDITION:
+## POST CONDITION:
 
 **1.** Successful: logged in successfully.
 
