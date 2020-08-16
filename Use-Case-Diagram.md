@@ -37,6 +37,7 @@
 
 **3.** Exception: Stay in same page if possible.
 
+***
 
 ## TITLE:  View dashboard
 
