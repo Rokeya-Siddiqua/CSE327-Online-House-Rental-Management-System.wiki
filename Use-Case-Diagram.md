@@ -24,7 +24,7 @@
 
 **3.** Internet connection lost.
 
-4. Incorrect URL.
+**4.** Incorrect URL.
 
 ## PRE-CONDITION:
 
