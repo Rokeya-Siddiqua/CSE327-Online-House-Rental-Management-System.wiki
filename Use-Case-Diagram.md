@@ -47,3 +47,45 @@
 ***
 
 
+## TITLE:  Data Management
+
+## ACTOR: Admin
+
+## SCENARIO/DESCRIPTION:
+
+**1.** Admin choose to enter into the data management page.
+
+**2.** The data management page will be shown to admin in which product/data details will be stored. 
+
+**3.** Admin can view and edit all of those data. Data about the current products/vacant houses / tenant requests will be stored which will help the admin to maintain a balance in his/her business.
+
+
+## EXCEPTION:
+
+**1.** Required page not found.
+
+**2.** No database connection.
+
+**3.** Internet connection lost.
+
+**4.** Incorrect URL.
+
+## PRE-CONDITION:
+
+**1.** Admin must have the URL of “User dashboard page”.
+
+## POST CONDITION:
+
+### 1. Successful: 
+
+* Admin can view the data management page successfully.
+
+### 2. Unsuccessful: 
+
+* Couldn’t load this page. Reload this page.
+
+### 3. Exception: 
+
+* Stay in same page if possible.
+
+***
