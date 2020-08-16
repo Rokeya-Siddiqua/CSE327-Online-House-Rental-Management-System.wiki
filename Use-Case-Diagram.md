@@ -309,6 +309,52 @@
 
 **3.**Exception: Stay in same page if possible.
 
+***
+## USE CASE TITLE:  Tenant type
+
+## ACTOR: User (Landlord , tenant)
+
+## SCENARIO/DESCRIPTION:
+
+**1.** Tenant search home by mentioning his/her type.
+
+**2.** Admin validates the information.
+
+**3.** Tenant is a student so he/she share the room.
+
+**4.** Admin suggest some roommate tenant details to existing tenant.
+
+**5.** Admin give some details about roommates.
+
+**6.** Tenant ask for paying guest for weekly, monthly or yearly.
+
+**7.** Admin provide suggest and validate all the information.
+
+## EXCEPTION:
+
+**1.** User account not found.
+
+**2.** User did not login to the system.
+
+**3.** No database connection.
+
+**4.** No internet connection.
+
+## PRE CONDITION:
+
+**1.** User needs to have a registered account with proper information.
+
+**2.** User needs to login first.
+
+## POST CONDITION:
+
+**1.** Successful: Information found successfully.
+
+**2.** Unsuccessful: Stay in this page, showing error message.
+
+**3.** Exception: Stay in same page if possible.
+
+***
 
 
 
