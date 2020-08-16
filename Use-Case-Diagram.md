@@ -55,7 +55,7 @@
 
 **1.** Admin choose to enter into the data management page.
 
-**2.** The data management page will be shown to admin in which product/data details will be stored. 
+**2.** The data management page will be shown to admin in which data details will be stored. 
 
 **3.** Admin can view and edit all of those data. Data about the current products/vacant houses / tenant requests will be stored which will help the admin to maintain a balance in his/her business.
 
