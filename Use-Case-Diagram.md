@@ -10,25 +10,25 @@
 
 ## SCENARIO/DESCRIPTION:
 
-1. Admin choose to view the user dashboard.
+**1.** Admin choose to view the user dashboard.
 
-2. The user dashboard will be shown to admin in which users’ details will be stored.
+**2.** The user dashboard will be shown to admin in which users’ details will be stored.
 
-3. Admin can add, delete an update all of those information. 
+**3.** Admin can add, delete an update all of those information. 
 
 ## EXCEPTION:
 
-1. Required page not found.
+**1.** Required page not found.
 
-2. No database connection.
+**2.** No database connection.
 
-3. Internet connection lost.
+**3.** Internet connection lost.
 
 4. Incorrect URL.
 
 ## PRE-CONDITION:
 
-1. Admin must have the URL of “User dashboard page”.
+**1.** Admin must have the URL of “User dashboard page”.
 
 ## POST CONDITION:
 
