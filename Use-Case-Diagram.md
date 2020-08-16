@@ -356,6 +356,49 @@
 
 ***
 
+## TITLE:  Money Transaction
+
+## ACTOR: User ( Landlord , tenant)
+
+## SCENARIO/DESCRIPTION:
+
+**1.** Tenant wants to confirm house by giving the advance payment, so he selects a payment method.
+
+**2.** Tenants choose Bkash to pay the money.
+
+**3.** Admin validates the payment details.
+
+**4.** Tenant doesn’t have Bangladeshi currency with him so he changed the Dollar to TK to pay the Bill.
+
+## EXCEPTION:
+
+**1.** User account not found.
+
+**2.** No database connection.
+
+**3.** Customer Authentications failed.
+
+## PRE CONDITION:
+
+**1.** User needs to have a registered account.
+
+**2.** User needs to login 
+
+**3.** User needs have a Bkash/Rocket account.
+
+**4.** User needs to have enough balances in his/her account. 
+
+## POST CONDITION:
+
+**1.** Successful: Money transection is successful.
+
+**2.** Unsuccessful: Not enough money to transfer, try again showing error message.
+
+**3.** Exception: Stay in same page if possible.
+
+***
+
+
 
 
 
