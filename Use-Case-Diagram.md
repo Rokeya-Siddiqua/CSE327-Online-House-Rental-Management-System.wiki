@@ -2,18 +2,22 @@
 
 # USE CASES: Scenario as Steps
 ***
+
 ## TITLE : Login
 
-## ACTOR: User ( Landlord, tenant)
+##  ACTOR: User ( Landlord, tenant)
 
 ## SCENARIO/DESCRIPTION:
 
-**1.** Input user id and password.
-**2. **Check user id and password.
-**3.** Admin validates the information.
-**4. **Admin ask user to get membership card for more advantages.  
+**1.**Input user id and password.
 
-##EXCEPTION:
+**2. ** Check user id and password.
+
+**3. ** Admin validates the information.
+
+**4. ** Admin ask user to get membership card for more advantages.  
+
+EXCEPTION:
 **1.**User account not Found
 **2.**Required page not found.
 **3.**No database connection.
@@ -41,19 +45,19 @@
 
 ## EXCEPTION:
 
-**1.** Required page not found.
+**1. **Required page not found.
 
-**2.** No database connection.
+**2** No database connection.
 
-**3.** Internet connection lost.
+**3**Internet connection lost.
 
-**4.** Incorrect URL.
+**4**Incorrect URL.
 
 ## PRE-CONDITION:
 
-**1.** Admin must have the URL of “User dashboard page”.
+**1** Admin must have the URL of “User dashboard page”.
 
-## POST CONDITION:
+##  POST CONDITION:
 
 ### 1. Successful: 
 
