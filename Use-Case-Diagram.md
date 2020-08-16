@@ -147,6 +147,50 @@
 
 ***
 
+## TITLE:  Contact us
+
+## ACTOR: User ( Landlord , tenant)
+
+## SCENARIO/DESCRIPTION:
+
+**1.** A tenant want to know what kind of facilities can get from the house located to A-Block, so he/she sent a mail to admin.
+
+**2.** Admin stored the record in the database.
+
+**3.** Admin replied him with a mail regarding all the information of house which he/she looking for.
+
+**4.** A landlord wants to know how he/she will can give a rent to their house through this app, so admin came into a live video chat and helped them to 
+       understand.
+
+**5.** A tenant wants to see the house and neighborhood, so he/she give admin a massage regarding visit.
+
+**6.** Admin sent him/her a confirmation massage with other necessary information.
+
+## EXCEPTION:
+
+**1.** Email Address is not found.
+
+**2.** No internet connection. 
+
+## PRE CONDITION:
+
+**1.**User needs an active Email to contact.
+
+**2.**User need an active phone number for massage notification.
+
+**3.**User has to have a good internet connection to live chat.
+
+## POST CONDITION:
+
+**1.** Successful: User successfully contact with the admin.
+
+**2.** Unsuccessful: Make sure your email works perfectly.
+
+**3.** Exception: Stay in same page if possible.
+
+***
+
+
 
 ## TITLE:  View dashboard
 
