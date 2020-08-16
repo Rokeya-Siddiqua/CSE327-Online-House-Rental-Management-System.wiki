@@ -44,38 +44,38 @@
 
 ## SCENARIO/DESCRIPTION:
 
-* 1.	Input user id, password, name, phone number, address, national id, date of birth, email address ,Confirm password.
+**1.**  Input user id, password, name, phone number, address, national id, date of birth, email address ,Confirm password.
 
-* 2.	User mentioned his type whether he is landlord or tenant.
+**2.**	User mentioned his type whether he is landlord or tenant.
 
-* 3.	Admin stored all the data.
+**3.**	Admin stored all the data.
 
-* 4.    User is asked to give fingerprint for authentication.
+**4.**  User is asked to give fingerprint for authentication.
 
-* 5.	Admin validates all the information.
+**5.**	Admin validates all the information.
 
-* 6.	User is asked some secret question to verify.
+**6.**	User is asked some secret question to verify.
 
-* 7.	Store user information into the database.  
+**7.**	Store user information into the database.  
 
 ##  EXCEPTION:
 
-* 1.	Proper information not given. 
+**1.**	Proper information not given. 
 
-* 2.	Verifications failed.
+**2.**	Verifications failed.
 
-* 3.	No database connection.
+**3.**	No database connection.
 
 ##  PRE CONDITION:
 
-* 1.	URL of  “New User” hyperlink page.
+**1.**	URL of  “New User” hyperlink page.
 
 ## POST CONDITION:
-* ### 1.  Successful: Create account successfully.
+ **### 1.**  Successful: Create account successfully.
 
-* ### 5	  Unsuccessful: Any field left behind, showing error massage.
+ **### 5**   Unsuccessful: Any field left behind, showing error massage.
 
-* ### 6.  Exception: Stay in same page if possible.
+**### 6. **  Exception: Stay in same page if possible.
 
 ***
 
