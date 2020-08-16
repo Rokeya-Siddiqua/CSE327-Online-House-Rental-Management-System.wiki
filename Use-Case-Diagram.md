@@ -32,11 +32,17 @@
 
 ## POST CONDITION:
 
-1. Successful: Admin can view user dashboard successfully.
+### 1. Successful: 
 
-2. Unsuccessful: Couldn’t load this page. Reload this page.
+* Admin can view user dashboard successfully.
 
-3. Exception: Stay in same page if possible.
+### 2. Unsuccessful: 
+
+* Couldn’t load this page. Reload this page.
+
+### 3. Exception: 
+
+* Stay in same page if possible.
 
 ***
 
