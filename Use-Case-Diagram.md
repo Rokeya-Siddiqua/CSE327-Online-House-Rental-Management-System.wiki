@@ -9,13 +9,12 @@
 
 ## SCENARIO/DESCRIPTION:
 
-**1.**Input user id and password.
+**1. **Input user id and password.
+**2. **Check user id and password.
 
-**2. ** Check user id and password.
+**3.** Admin validates the information.
 
-**3. ** Admin validates the information.
-
-**4. ** Admin ask user to get membership card for more advantages.  
+**4.** Admin ask user to get membership card for more advantages.  
 
 EXCEPTION:
 **1.**User account not Found
