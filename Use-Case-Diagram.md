@@ -1,1 +1,43 @@
 # [USE CASE DIAGRAM drive link](https://drive.google.com/file/d/1-6r38slLkSiZ1iyt5p-J2BpRuCHX9EEg/view?usp=sharing)
+
+# USE CASES: Scenario as Steps: 
+***
+
+
+## TITLE:  View dashboard
+
+## ACTOR: Admin
+
+## SCENARIO/DESCRIPTION:
+
+1. Admin choose to view the user dashboard.
+
+2. The user dashboard will be shown to admin in which users’ details will be stored.
+
+3. Admin can add, delete an update all of those information. 
+
+## EXCEPTION:
+
+1. Required page not found.
+
+2. No database connection.
+
+3. Internet connection lost.
+
+4. Incorrect URL.
+
+## PRE-CONDITION:
+
+1. Admin must have the URL of “User dashboard page”.
+
+## POST CONDITION:
+
+1. Successful: Admin can view user dashboard successfully.
+
+2. Unsuccessful: Couldn’t load this page. Reload this page.
+
+3. Exception: Stay in same page if possible.
+
+***
+
+
