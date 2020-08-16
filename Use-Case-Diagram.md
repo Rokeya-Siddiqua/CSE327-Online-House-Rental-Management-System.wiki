@@ -2,6 +2,29 @@
 
 # USE CASES: Scenario as Steps
 ***
+## TITLE : Login
+
+## ACTOR: User ( Landlord, tenant)
+
+## SCENARIO/DESCRIPTION:
+
+**1.** Input user id and password.
+**2. **Check user id and password.
+**3.** Admin validates the information.
+**4. **Admin ask user to get membership card for more advantages.  
+
+##EXCEPTION:
+**1.**User account not Found
+**2.**Required page not found.
+**3.**No database connection.
+
+##PRE CONDITION:
+**1.**User has to have a registered account.
+
+##POST CONDITION:
+**1.**Successful: logged in successfully.
+**2.**Unsuccessful: Stay in same page showing error massage.
+**3.**Exception: Stay in same page if possible.
 
 
 ## TITLE:  View dashboard
