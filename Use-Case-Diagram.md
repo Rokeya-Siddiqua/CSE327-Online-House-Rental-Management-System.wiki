@@ -223,6 +223,52 @@
 **3.** Exception: Stay in same page if possible or try again.
 
 ***
+## USE CASE TITLE:  Search For Home
+
+## ACTOR: User (tenant)
+
+## SCENARIO/DESCRIPTION:
+
+**1.** Tenant choose to enter location, house size and prize.
+
+**2.** Admin showed him some house from database and ask him whether he wants to view more about that house.
+
+**3.** Tenant navigate view details and get all the information.
+
+**4.** Admin ask him whether he wants AR view or not and wants to like this house for further information.
+
+**5.** Tenant used Goggle Map to see the exact location and nearby location.
+
+**6.** Tenant used GPS the track the location.
+
+## EXCEPTION:
+
+**1.** User account not found.
+
+**2.** User did not login to the system.
+
+**3.** No database connection.
+
+**4.** No internet connection.
+
+## PRE CONDITION:
+
+**1.** User needs to have a registered account.
+
+**2.** User needs to login first.
+
+**3.** User needs to know some basic idea to navigate.
+
+## POST CONDITION:
+
+**1.** Successful: Search is successful.
+
+**2.** Unsuccessful: The home you are looking for not found, try again, showing error message.
+
+**3.** Exception: Stay in same page if possible.
+
+***
+
 
 ## TITLE:  View dashboard
 
