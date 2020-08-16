@@ -78,6 +78,35 @@
 **### 6. **  Exception: Stay in same page if possible.
 
 ***
+##  TITLE:  Language
+
+## ACTOR: User ( Landlord , tenant)
+
+## SCENARIO/DESCRIPTION:
+
+**1.** User chose Bengali language to visit the app.
+
+## EXCEPTION:
+
+**1.**  Required page not found. 
+
+**2.**  No database connection.
+
+## PRE CONDITION:
+
+**1.** User has to have a registered account.
+
+**2.** User has to login first.
+
+## POST CONDITION:
+
+**1.** Successful: User have found information successfully.
+
+**2.** Unsuccessful: Stay in same page showing error massage.
+
+**3.** Exception: Stay in same page if possible.
+
+***
 
 
 
