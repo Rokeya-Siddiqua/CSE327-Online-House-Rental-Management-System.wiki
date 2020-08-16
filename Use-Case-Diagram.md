@@ -131,3 +131,45 @@
 * Stay in same page if possible.
 
 ***
+
+## TITLE:  Notifications
+
+## ACTOR: Admin
+
+## SCENARIO/DESCRIPTION:
+
+**1.** Admin choose to check the notifications.
+
+**2.** The notifications view page will be shown to admin in which all of the notifications will be stored. 
+
+**3.** Admin can send notification to tenant as house rent reminder, house confirmation and payment complete, tenant as vacant houses in his/her current location, landlord as house request, users as get membership and print receipt.
+
+## EXCEPTION:
+
+**1.** Required page not found.
+
+**2.** No database connection.
+
+**3.** Internet connection lost.
+
+**4.** Incorrect URL.
+
+## PRE-CONDITION:
+
+**1.** Admin must have the URL of “Notification page”.
+
+## POST CONDITION:
+
+### 1. Successful: 
+
+* Admin can check the notification page successfully.
+
+### 2. Unsuccessful: 
+
+* Couldn’t load this page. Reload this page.
+
+### 3. Exception: 
+
+* Stay in same page if possible.
+
+***
