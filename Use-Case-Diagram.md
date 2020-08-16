@@ -269,6 +269,49 @@
 
 ***
 
+##  TITLE:  Home Decorate
+
+## ACTOR: User (tenant)
+
+## SCENARIO/DESCRIPTION:
+
+**1.** Tenant wants to decorate his/her house. 
+
+**2.** Admin sent tenant some images to choose.
+
+**3.** Tenant virtually decorate his/her room by arranging furniture’s, lights and fans as he/she wanted.
+
+## EXCEPTION:
+
+**1.**User account not found.
+
+**2.**User did not login to the system.
+
+**3.**No database connection.
+
+**4.**No internet connection.
+
+## PRE CONDITION:
+
+**1.**User needs to have a registered account.
+
+**2.**User needs to login first.
+
+**3.**User needs to know some basic idea to navigate.
+
+**4.**User needs to know how to use the virtual software tool.
+
+## POST CONDITION:
+
+**1.**Successful: home decorate is successful.
+
+**2.**Unsuccessful: The virtual software tool doesn’t work properly, showing error message.
+
+**3.**Exception: Stay in same page if possible.
+
+
+
+
 
 ## TITLE:  View dashboard
 
