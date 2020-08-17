@@ -11,3 +11,7 @@
 ## [Home page drive link](https://drive.google.com/file/d/11xT2zpkzhzLuLmWGj3T1fiCY8jhIfMCt/view?usp=sharing)
 
 ## [Tenant page drive link](https://drive.google.com/file/d/1h-GHgoGaFxHJPRHkSVn5MLA3thQ8f-F2/view?usp=sharing)
+
+## [Landlord page drive link](https://drive.google.com/file/d/1X4Ra1OW_E6RtN6zwi7Pdwabk9Em_aCoR/view?usp=sharing)
+
+## [User profile page drive link](https://drive.google.com/file/d/11xyU_H6dAHTud4VD4ctzA51kB2bInzMV/view?usp=sharing)
