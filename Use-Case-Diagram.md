@@ -3,6 +3,10 @@
 ***
 
 ***
+[USE CASE DETAILS pdf drive link](https://drive.google.com/file/d/1c-ZXSUFbwdC3-ZRC6nC7_xRaICDasvPT/view?usp=sharing)
+***
+
+***
 
 
 # USE CASES: Scenario as Steps
