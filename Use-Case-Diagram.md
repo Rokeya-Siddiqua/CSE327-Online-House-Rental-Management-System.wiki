@@ -208,11 +208,11 @@
 
 ## PRE CONDITION:
 
-**1.**User needs an active Email to contact.
+**1.** User needs an active Email to contact.
 
-**2.**User need an active phone number for massage notification.
+**2.** User need an active phone number for massage notification.
 
-**3.**User has to have a good internet connection to live chat.
+**3.** User has to have a good internet connection to live chat.
 
 ## POST CONDITION:
 
@@ -336,23 +336,23 @@
 
 ## EXCEPTION:
 
-**1.**User account not found.
+**1.** User account not found.
 
-**2.**User did not login to the system.
+**2.** User did not login to the system.
 
-**3.**No database connection.
+**3.** No database connection.
 
-**4.**No internet connection.
+**4.** No internet connection.
 
 ## PRE CONDITION:
 
-**1.**User needs to have a registered account.
+**1.** User needs to have a registered account.
 
-**2.**User needs to login first.
+**2.** User needs to login first.
 
-**3.**User needs to know some basic idea to navigate.
+**3.** User needs to know some basic idea to navigate.
 
-**4.**User needs to know how to use the virtual software tool.
+**4.** User needs to know how to use the virtual software tool.
 
 ## POST CONDITION:
 
@@ -488,17 +488,17 @@
 
 ## EXCEPTION:
 
-**1. **Required page not found.
+**1.** Required page not found.
 
-**2** No database connection.
+**2.** No database connection.
 
-**3**Internet connection lost.
+**3.** Internet connection lost.
 
-**4**Incorrect URL.
+**4.** Incorrect URL.
 
 ## PRE-CONDITION:
 
-**1** Admin must have the URL of “User dashboard page”.
+**1.** Admin must have the URL of “User dashboard page”.
 
 ##  POST CONDITION:
 
