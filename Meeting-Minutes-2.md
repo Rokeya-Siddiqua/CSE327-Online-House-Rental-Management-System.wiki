@@ -1,6 +1,6 @@
 # [Meeting 1 pdf drive link](https://drive.google.com/file/d/14ZY8E3nVPH0sfHlcD_nAUEeEwr9c4RaM/view?usp=sharing)
 
-# [https://drive.google.com/file/d/1s0UqbtLWR5Y2aeLT9rLCX69RCGXM9IvV/view?usp=sharing](Meeting 2 screenshot drive link)
+
 
 ### Date/Location: 16-8-2020, through Google meeting
 
