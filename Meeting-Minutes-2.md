@@ -2,7 +2,7 @@
 
 ### Attendees: Rokeya Siddiqua (RS), Nusrat Islam (NI)
 
-### Takes: Rokeya Siddiqua (RS)
+### Takes: Nusrat Islam (NI)
 
 ### Start Time: [04:30pm]
 
