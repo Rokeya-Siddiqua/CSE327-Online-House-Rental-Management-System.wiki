@@ -24,7 +24,7 @@
 
 * We’ll be using XML and Java programming language in the project.
 
-* At first we will draw the Unified Modeling Language (UML).
+* At first we will draw the User Interface (UI).
 
 * Draw the Use Case Diagram.
 
@@ -43,7 +43,7 @@
 ***
 
 
-**1.** Draw the Unified Modeling Language (UML).
+**1.** Draw the User Interface (UI).
 
 **2.** Draw the Use Case Diagram.
 
