@@ -4,6 +4,6 @@
 
 ## [Login page drive link](https://drive.google.com/file/d/1XehilDobdS1x_Bq5Y5gxb5Hachtw3A8X/view?usp=sharing)
 
-## [Register page drive link](https://drive.google.com/file/d/1kDh4AVufTLRnYTJYw2IAClDWtsMtEVjo/view?usp=sharing)
+## [Register page drive link](https://drive.google.com/file/d/1qR2JoAVJ0yvqPRs3juKEW9KTDmGuus5I/view?usp=sharing)
 
 ## [Demo page drive link](https://drive.google.com/file/d/1BP9drdMHi-OwVzTzS8rWNoAgMBkabjrK/view?usp=sharing)
