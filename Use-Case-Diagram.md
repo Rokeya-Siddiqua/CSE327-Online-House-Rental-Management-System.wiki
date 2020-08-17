@@ -8,9 +8,6 @@
 # USE CASES: Scenario as Steps
 ***
 
-***
-
-
 ## TITLE : Login
 
 ##  ACTOR: User ( Landlord, tenant)
