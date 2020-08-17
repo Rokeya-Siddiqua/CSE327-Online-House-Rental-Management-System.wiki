@@ -1,7 +1,15 @@
 # [USE CASE DIAGRAM drive link](https://drive.google.com/file/d/1-6r38slLkSiZ1iyt5p-J2BpRuCHX9EEg/view?usp=sharing)
 
+***
+
+***
+
+
 # USE CASES: Scenario as Steps
 ***
+
+***
+
 
 ## TITLE : Login
 
@@ -31,13 +39,20 @@
 
 ## POST CONDITION:
 
-**1.** Successful: logged in successfully.
+### 1. Successful: 
 
-**2.** Unsuccessful: Stay in same page showing error massage.
+* logged in successfully.
 
-**3.** Exception: Stay in same page if possible.
+### 2. Unsuccessful: 
+
+* Stay in same page showing error massage.
+
+### 3. Exception: 
+
+* Stay in same page if possible.
 
 ***
+
 ## TITLE:  Register
 
 ## ACTOR: User ( Landlord , tenant)
@@ -71,13 +86,22 @@
 **1.**	URL of  “New User” hyperlink page.
 
 ## POST CONDITION:
- **### 1.**  Successful: Create account successfully.
 
- **### 5**   Unsuccessful: Any field left behind, showing error massage.
+### 1. Successful: 
 
-**### 6. **  Exception: Stay in same page if possible.
+* Create account successfully.
+
+### 5 Unsuccessful: 
+
+* Any field left behind, showing error massage.
+
+### 6. Exception: 
+
+* Stay in same page if possible.
+
 
 ***
+
 ##  TITLE:  Language
 
 ## ACTOR: User ( Landlord , tenant)
@@ -100,13 +124,20 @@
 
 ## POST CONDITION:
 
-**1.** Successful: User have found information successfully.
+### 1. Successful: 
 
-**2.** Unsuccessful: Stay in same page showing error massage.
+* User have found information successfully.
 
-**3.** Exception: Stay in same page if possible.
+### 2. Unsuccessful: 
+
+* Stay in same page showing error massage.
+
+### 3. Exception: 
+
+* Stay in same page if possible.
 
 ***
+
 ## USE CASE TITLE:  Help
 
 ## ACTOR: User ( Landlord , tenant)
@@ -135,15 +166,21 @@
 
 ## PRE CONDITION:
 
-**1.**User has to have a good internet connection to search and ask questions and to download materials(pdf/slideshow/shot videos) .
+**1.** User has to have a good internet connection to search and ask questions and to download materials(pdf/slideshow/shot videos) .
 
 ## POST CONDITION:
 
-**1.** Successful: User have found information successfully.
+### 1. Successful: 
 
-**2.** Unsuccessful: Stay in same page showing error massage.
+* User have found information successfully.
 
-**3.** Exception: Stay in same page if possible.
+### 2. Unsuccessful: 
+
+* Stay in same page showing error massage.
+
+### 3. Exception: 
+
+* Stay in same page if possible.
 
 ***
 
@@ -182,11 +219,17 @@
 
 ## POST CONDITION:
 
-**1.** Successful: User successfully contact with the admin.
+### 1. Successful: 
 
-**2.** Unsuccessful: Make sure your email works perfectly.
+* User successfully contact with the admin.
 
-**3.** Exception: Stay in same page if possible.
+### 2. Unsuccessful: 
+
+* Make sure your email works perfectly.
+
+### 3. Exception: 
+
+* Stay in same page if possible.
 
 ***
 
@@ -216,13 +259,20 @@
 
 ## POST CONDITION:
 
-**1.** Successful: Feedback is recorded successfully, Thanks for staying with us.
+### 1. Successful: 
 
-**2.** Unsuccessful: Feedback is not sent showing error massage.
+* Feedback is recorded successfully, Thanks for staying with us.
 
-**3.** Exception: Stay in same page if possible or try again.
+### 2. Unsuccessful: 
+
+* Feedback is not sent showing error massage.
+
+### 3. Exception: 
+
+* Stay in same page if possible or try again.
 
 ***
+
 ## USE CASE TITLE:  Search For Home
 
 ## ACTOR: User (tenant)
@@ -261,11 +311,17 @@
 
 ## POST CONDITION:
 
-**1.** Successful: Search is successful.
+### 1. Successful: 
 
-**2.** Unsuccessful: The home you are looking for not found, try again, showing error message.
+* Search is successful.
 
-**3.** Exception: Stay in same page if possible.
+### 2. Unsuccessful: 
+
+* The home you are looking for not found, try again, showing error message.
+
+### 3. Exception: 
+
+* Stay in same page if possible.
 
 ***
 
@@ -303,13 +359,20 @@
 
 ## POST CONDITION:
 
-**1.**Successful: home decorate is successful.
+### 1. Successful: 
 
-**2.**Unsuccessful: The virtual software tool doesn’t work properly, showing error message.
+* home decorate is successful.
 
-**3.**Exception: Stay in same page if possible.
+### 2. Unsuccessful: 
+
+* The virtual software tool doesn’t work properly, showing error message.
+
+### 3. Exception: 
+
+* Stay in same page if possible.
 
 ***
+
 ## USE CASE TITLE:  Tenant type
 
 ## ACTOR: User (Landlord , tenant)
@@ -348,11 +411,17 @@
 
 ## POST CONDITION:
 
-**1.** Successful: Information found successfully.
+### 1. Successful: 
 
-**2.** Unsuccessful: Stay in this page, showing error message.
+* Information found successfully.
 
-**3.** Exception: Stay in same page if possible.
+### 2. Unsuccessful: 
+
+* Stay in this page, showing error message.
+
+### 3. Exception: 
+
+* Stay in same page if possible.
 
 ***
 
@@ -390,11 +459,17 @@
 
 ## POST CONDITION:
 
-**1.** Successful: Money transection is successful.
+### 1. Successful: 
 
-**2.** Unsuccessful: Not enough money to transfer, try again showing error message.
+* Money transaction is successful.
 
-**3.** Exception: Stay in same page if possible.
+### 2. Unsuccessful: 
+
+* Not enough money to transfer, try again showing error message.
+
+### 3. Exception: 
+
+* Stay in same page if possible.
 
 ***
 
