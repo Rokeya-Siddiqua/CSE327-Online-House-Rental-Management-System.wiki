@@ -58,5 +58,51 @@
 
  ## Not Acceptable:
 
-* 	
+* 
+	
 ***
+
+## Methods Names:
+
+* Methods names typed in a lower Camel Case.
+
+## Example:
+
+## Acceptable:
+
+* isNull().
+
+* locationListener().
+
+* googleMap.
+
+## Not Acceptable:
+
+* demopage.
+
+* Log_Out. 
+
+***
+
+## Constants: 
+
+* Constants are types in uppercase.
+
+* Constants separated by an underscore.
+
+## Example:
+
+## Acceptable:
+
+* MAX_VALUE.
+
+* MIN_VALUE.
+
+## Not Acceptable:
+
+* Size_number.
+
+* Log_Out .
+
+***
+
