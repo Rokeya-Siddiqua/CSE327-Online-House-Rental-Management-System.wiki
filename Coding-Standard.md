@@ -62,7 +62,7 @@
 	
 ***
 
-## Methods Names:
+## 4. Methods Names:
 
 * Methods names typed in a lower Camel Case.
 
@@ -84,7 +84,7 @@
 
 ***
 
-## Constants: 
+## 5. Constants: 
 
 * Constants are types in uppercase.
 
@@ -105,4 +105,26 @@
 * Log_Out .
 
 ***
+## 6. Variables :
+
+* Variables are typed in lower Camel Case.
+
+## Example: 
+
+## Acceptable:
+
+* phoneNumber.
+
+* birthdate.
+
+* email.
+
+## Not Acceptable: 
+
+* PassWord.
+
+* Logout.
+
+***
+
 
