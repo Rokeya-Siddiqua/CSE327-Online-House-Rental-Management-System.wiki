@@ -55,8 +55,8 @@ Actions
 | Action-2 |       NI      | 22/08/2019 |
 | Action-3 |     RS, NI    | 20/09/2020 |
 | Action-4 |     RS, NI    | 17/08/2020 |
-| Action-5 |     RS, NI    | 22/08/2020 |
-| Action-6 |     RS, NI    | 22/08/2020 |
+| Action-5 |     RS        | 22/08/2020 |
+| Action-6 |     NI        | 22/08/2020 |
 | Action-7 |     RS, NI    | 20/09/2020 |
 
 ***
