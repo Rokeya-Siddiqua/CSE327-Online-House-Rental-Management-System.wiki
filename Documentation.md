@@ -57,6 +57,28 @@ functions, APIs, key words/index ect.. technical descriptions of the machinery a
 
 # Project Website:
 
+**1. Project idea related links:**
+
+**2. SRS related links:**
+
+**3. Use case diagram related links:**
+
+**4. User interface related links:**
+
+**5. Class diagram related links:**
+
+**6. database schema related links:**
+
+**7. Coding standard related links:**
+
+**8. Written Documentation related links:**
+
+https://guides.lib.berkeley.edu/how-to-write-good-documentation
+
+https://www.oracle.com/java/technologies/javase/javadoc-tool.html
+
+https://docs.oracle.com/javase/1.5.0/docs/api/index.html?xd_co_f=52a96d32-04a2-42c8-bea5-f641f7aac4d6
+
 _give all the links about this project we used already/need to use_
 
 
