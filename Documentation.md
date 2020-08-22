@@ -18,14 +18,17 @@ If any Tenant wants to know the available house and the other related informatio
 
 Users can change language, register, communicate with the admin, search for house, get notifications depending on his/her location, get help through voice assistant, like houses, decorate house, view in AR view, google map, rent payment, change currency, store transaction history, set rent reminder, get reliable security, complain, give ratings and feedback.
 
-## links to more Documentations:  
-
-_code documentation and community documentation link must be given here_
 
 ## Quick Examples:
 
 
 ## Quick start guideline:
+
+### Data format:
+**1.** Under/data/folder you will find three sub-folders named, "Data4Model", "ModelRes" and "Token".
+
+**2.** The data sets are tokenized and results are saved in "Tokens"......
+
 
 ### How to run the code:
 
@@ -33,14 +36,28 @@ _code documentation and community documentation link must be given here_
 
 **2.** You can click on the open project option and load the file in that. Then just run the project.
 
+## links to more Documentations:  
+
+_code documentation and community documentation link must be given here_
+
+
 ### instructions on how to install the software:
 
 ## Project organization:
 
-### Data format:
-**1.** Under/data/folder you will find three sub-folders named, "Data4Model", "ModelRes" and "Token".
+_which organization used this software/will use_
 
-**2.** The data sets are tokenized and results are saved in "Tokens"......
+# Tutorials / Guides:
+
+_after the project will be completed, we will record a video about how to use our app and upload it_
+
+# Reference Documentation
+
+functions, APIs, key words/index ect.. technical descriptions of the machinery and how to operate it.
+
+# Project Website:
+
+_give all the links about this project we used already/need to use_
 
 
 ***
