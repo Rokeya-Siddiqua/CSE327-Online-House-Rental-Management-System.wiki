@@ -18,6 +18,34 @@ If any Tenant wants to know the available house and the other related informatio
 
 Users can change language, register, communicate with the admin, search for house, get notifications depending on his/her location, get help through voice assistant, like houses, decorate house, view in AR view, google map, rent payment, change currency, store transaction history, set rent reminder, get reliable security, complain, give ratings and feedback.
 
+## Quick start guideline:
+
+### How to run the code:
+
+**1.** You can create a new project using Android Studio in the source code folder. Make sure the API version (23) must be same, all the jar files in the lib folder are leaded. Then just run the main file: OnlineHouseRent.xml/OnlineHouseRent.java.
+
+**2.** You can click on the open project option and load the file in that. Then just run the project.
+
+### links to more Documentations:  
+
+_code documentation and community documentation link must be given here_
+
+## Project organization:
+
+### Data format:
+**1.** Under/data/folder you will find three sub-folders named, "Data4Model", "ModelRes" and "Token".
+
+**2.** The data sets are tokenized and results are saved in "Tokens"......
+
+
+***
+
+***
+
+# Code Documentation
+***
+
+***
 
 ##  Tools for documentation: Javadoc 
 
