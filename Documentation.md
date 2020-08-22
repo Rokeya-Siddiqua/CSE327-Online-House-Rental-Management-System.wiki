@@ -34,7 +34,7 @@ Users can change language, register, communicate with the admin, search for hous
 
 **1.** You can create a new project using Android Studio in the source code folder. Make sure the API version (23) must be same, all the jar files in the lib folder are leaded. Then just run the main file: OnlineHouseRent.xml/OnlineHouseRent.java.
 
-**2.** You can click on the open project option and load the file in that. Then just run the project.
+**2.** After opening the Android Studio, you can click on the open project option and load the file in the Android Studio. Then just run the project.
 
 ## links to more Documentations:  
 
@@ -43,19 +43,36 @@ _code documentation and community documentation link must be given here_
 
 ### instructions on how to install the software:
 
+**Step 1:** Configure your smartphone.
+
+**Step 2:** Locate the software by typing the software name _Online House Rent_ in the search option of google.
+
+**Step 3:** Install a file manager.
+
+**Step 4:** Download the software.
+
+**Step 5:** Install the software.
+
+**Step 6:** Disable Unknown Sources.
+
+Use caution.
+
+
 ## Project organization:
 
 _which organization used this software/will use_
 
 # Tutorials / Guides:
 
-_after the project will be completed, we will record a video about how to use our app and upload it_
+_after the project will be completed, we will record a video about how the beginners can easily understand this app and upload the video_
 
 # Reference Documentation
 
 functions, APIs, key words/index ect.. technical descriptions of the machinery and how to operate it.
 
 # Project Website:
+
+_give all the links about this project we used already/need to use_
 
 **1. Project idea related links:**
 
@@ -79,7 +96,6 @@ https://www.oracle.com/java/technologies/javase/javadoc-tool.html
 
 https://docs.oracle.com/javase/1.5.0/docs/api/index.html?xd_co_f=52a96d32-04a2-42c8-bea5-f641f7aac4d6
 
-_give all the links about this project we used already/need to use_
 
 
 ***
