@@ -1,3 +1,8 @@
+
+***
+
+***
+
 # Written Documentation
 ***
 
@@ -7,7 +12,9 @@
 
 ## Brief introduction:
 
+Online House Rental Management System is a platform where a person can easily find a suitable house within his requirements. Our goal is to satisfy the needs of rental house owners and general people who want to find their desire house easily. As our technology is developing so fast and people are highly attracted with it, we thought that it can be the best platform to serve all around the city. And our city is growing rapidly and it is getting more harder for everyone to find the beautiful and planned neighborhoods. So it can be more beneficial for everyone to a find the desired house by staying at their own place.
 
+If any Tenant wants to know the available house and the other related information like price, residential or not, structure of the flat, security, location details, they can know through this platform.
 
 ##  Tools for documentation: Javadoc 
 
