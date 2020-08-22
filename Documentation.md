@@ -22,6 +22,9 @@ Users can change language, register, communicate with the admin, search for hous
 
 _code documentation and community documentation link must be given here_
 
+## Quick Examples:
+
+
 ## Quick start guideline:
 
 ### How to run the code:
@@ -29,6 +32,8 @@ _code documentation and community documentation link must be given here_
 **1.** You can create a new project using Android Studio in the source code folder. Make sure the API version (23) must be same, all the jar files in the lib folder are leaded. Then just run the main file: OnlineHouseRent.xml/OnlineHouseRent.java.
 
 **2.** You can click on the open project option and load the file in that. Then just run the project.
+
+### instructions on how to install the software:
 
 ## Project organization:
 
