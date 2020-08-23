@@ -22,6 +22,7 @@ A tenant can search based on keywords such as location, prices, size. A tenant c
 
 ## Quick Examples:
 
+_an example illustrating the circumstances in which your code would normally be used_
 
 ## Quick start guideline:
 
