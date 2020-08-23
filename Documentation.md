@@ -25,13 +25,13 @@ A tenant can search based on keywords such as location, prices, size. A tenant c
 
 ## Quick start guideline:
 
-### * Data format:
+* ### Data format:
 **1.** Under/data/folder you will find three sub-folders named, "Data4Model", "ModelRes" and "Token".
 
 **2.** The data sets are tokenized and results are saved in "Tokens"......
 
 
-### * How to run the code:
+* ### How to run the code:
 
 **1.** You can create a new project using Android Studio in the source code folder. Make sure the API version (23) must be same, all the jar files in the lib folder are leaded. Then just run the main file: OnlineHouseRent.xml/OnlineHouseRent.java.
 
@@ -74,7 +74,9 @@ _after the project will be completed, we will record a video about how the begin
 
 # Reference Documentation
 
-functions, APIs, key words/index ect.. technical descriptions of the machinery and how to operate it.
+functions, APIs, key words/index ect.. technical descriptions of the machinery and how to operate it. 
+
+_we will write it during code writing_
 
 # Project Website:
 
@@ -92,11 +94,23 @@ https://www.bdto-let.com/
 
 **2. SRS related links:**
 
+https://www.perforce.com/blog/alm/how-write-software-requirements-specification-srs-document
+
+https://www.geeksforgeeks.org/how-to-write-a-good-srs-for-your-project/
+
 **3. Use case diagram related links:**
 
 **4. User interface related links:**
 
+https://1000projects.org/online-house-rental-management-java-project.html
+
+https://www.pinterest.com/pin/353110427028667081/
+
 **5. Class diagram related links:**
+
+https://www.tutorialspoint.com/uml/uml_class_diagram.htm
+
+https://www.visual-paradigm.com/guide/uml-unified-modeling-language/uml-class-diagram-tutorial/
 
 **6. database schema related links:**
 
