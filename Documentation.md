@@ -101,6 +101,12 @@ https://www.geeksforgeeks.org/how-to-write-a-good-srs-for-your-project/
 
 **3. Use case diagram related links:**
 
+https://creately.com/blog/diagrams/use-case-diagram-tutorial/
+
+https://www.smartdraw.com/use-case-diagram/
+
+https://www.guru99.com/use-case-diagrams-example.html
+
 **4. User interface related links:**
 
 https://1000projects.org/online-house-rental-management-java-project.html
@@ -115,7 +121,13 @@ https://www.visual-paradigm.com/guide/uml-unified-modeling-language/uml-class-di
 
 **6. database schema related links:**
 
+https://www.holistics.io/blog/top-5-free-database-diagram-design-tools/
+
+https://dbdiagram.io/home
+
 **7. Coding standard related links:**
+
+https://www.perforce.com/blog/qac/9-coding-standards-best-practices
 
 **8. Written Documentation related links:**
 
