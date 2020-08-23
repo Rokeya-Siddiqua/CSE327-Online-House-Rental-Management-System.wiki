@@ -41,7 +41,7 @@ Users can change language, register, communicate with the admin, search for hous
 _code documentation and community documentation link must be given here_
 
 
-### instructions on how to install the software:
+## Instructions on how to install the software:
 
 **Step 1:** Configure your smartphone.
 
