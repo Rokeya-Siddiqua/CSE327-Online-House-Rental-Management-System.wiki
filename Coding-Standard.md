@@ -1,3 +1,14 @@
+# Indentation: Four spaces should be used as the unit of indentation. The indentation pattern should be consistently followed throughout.
+
+## Example:
+
+Indentation used in a loop construct. Four spaces are used for indentation.
+
+for    (   int  i  =  0  ;  i  <  numberOfEmployees  ;   ++i   )
+{
+totalWages   +=   employee [ i ] . wages   ; 
+}
+
 # Naming Conventions:
 
 ## 1. Package Names: 
