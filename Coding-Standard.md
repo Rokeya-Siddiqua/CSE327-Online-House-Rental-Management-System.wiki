@@ -147,13 +147,13 @@ totalWages   +=   employee [ i ] . wages   ;
 
 # Comments:
 
-# Block Comments: 
+## 1.Block Comments: 
 
 Block comments are used to provide descriptions of files, methods, data structures and algorithms. It should be used at the beginning of each file.
 
 Documentation comments delimited by /*…*…*/.
 
-## ****For Example,
+## For Example,
 
 /* 
 
@@ -163,7 +163,7 @@ Documentation comments delimited by /*…*…*/.
 
 ***
 
-## Single-Line & Trailing Comment: 
+## 2.Single-Line & Trailing Comment: 
 
 Short comments can appear on a single line indented to the level of the code that follows.
 
@@ -181,7 +181,7 @@ if (condition)
 
 ***
 
-## Commenting Codes:
+## 3.Commenting Codes:
 
 It can comment out a complete line or only a partial line and it should not be used on consecutive multiple lines for text comments, however, it may be 
 used in single or consecutive multiple lines for commenting out sections of code.
@@ -192,7 +192,7 @@ Documentation comments delimited by //.
 
 ***
 
-## Documentation Comment:
+## 4.Documentation Comment:
 
 Documentation comments are meant to describe the specification of the code, for developers who might not necessarily have the source code at hand. 
 
