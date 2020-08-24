@@ -147,7 +147,7 @@ totalWages   +=   employee [ i ] . wages   ;
 
 # Comments:
 
-## 1.Block Comments: 
+## 1. Block Comments: 
 
 Block comments are used to provide descriptions of files, methods, data structures and algorithms. It should be used at the beginning of each file.
 
@@ -163,7 +163,7 @@ Documentation comments delimited by /*…*…*/.
 
 ***
 
-## 2.Single-Line & Trailing Comment: 
+## 2. Single-Line & Trailing Comment: 
 
 Short comments can appear on a single line indented to the level of the code that follows.
 
@@ -181,7 +181,7 @@ if (condition)
 
 ***
 
-## 3.Commenting Codes:
+## 3. Commenting Codes:
 
 It can comment out a complete line or only a partial line and it should not be used on consecutive multiple lines for text comments, however, it may be 
 used in single or consecutive multiple lines for commenting out sections of code.
@@ -192,10 +192,56 @@ Documentation comments delimited by //.
 
 ***
 
-## 4.Documentation Comment:
+## 4. Documentation Comment:
 
 Documentation comments are meant to describe the specification of the code, for developers who might not necessarily have the source code at hand. 
 
 ## For Example,
 
 Documentation comments delimited by /**...*/.
+
+***
+
+# Use of Braces:  
+
+Braces should be used to delimit the bodies of conditional statements, control constructs, and blocks of scope.
+
+## Acceptable:
+
+for   (    int    j  =   0  ;   j  <   maxNum   ;   ++j    )
+
+{ 
+
+System.out.printf( “Show the Max number’);
+
+}
+
+## Not Acceptable: 
+
+for   ( int  j= 0; j < maxNum  ;  ++j ){ 
+
+System.out.printf( “Show the Max number’);
+
+}
+
+Braces shall be used even when there is only one statement in the control block.
+
+## Example: 
+
+## Bad:
+
+if (j == 0) 
+
+printf (“j is zero.\n”); 
+
+## Better:
+
+if (j == 0) 
+
+{
+
+printf (“j is zero.\n”); 
+
+}
+
+***
