@@ -245,3 +245,31 @@ printf (“j is zero.\n”);
 }
 
 ***
+
+# Member Order:
+
+Member order should be first public members after then protected members and lastly private member.
+
+## For Example,
+
+public static properties
+
+public properties
+
+protected properties
+
+private properties
+
+
+public constructors
+
+protected constructors
+
+private constructors
+
+
+static methods
+
+non-static method
+
+***
