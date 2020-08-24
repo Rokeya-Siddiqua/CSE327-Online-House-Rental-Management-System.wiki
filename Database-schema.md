@@ -1,1 +1,2 @@
 # [DATABASE SCHEMA image drive link](https://drive.google.com/file/d/1juiQNtjO5B5vNeLgveQZG8Nom1FtR_Zc/view?usp=sharing)
+# [DATABASE SCHEMA pdf drive link](https://drive.google.com/file/d/19w9FURc2QnkxHPuC_5DvnuAQBc4C6xCT/view?usp=sharing)
