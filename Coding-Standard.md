@@ -181,7 +181,7 @@ if (condition)
 
 ***
 
-# Commenting Codes:
+## Commenting Codes:
 
 It can comment out a complete line or only a partial line and it should not be used on consecutive multiple lines for text comments, however, it may be 
 used in single or consecutive multiple lines for commenting out sections of code.
