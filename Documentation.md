@@ -129,6 +129,10 @@ https://dbdiagram.io/home
 
 https://www.perforce.com/blog/qac/9-coding-standards-best-practices
 
+https://medium.com/@ronij.2508/coding-standards-in-java-e1b07a517104
+
+https://www.tutorialspoint.com/CamelCase-in-Java-naming-conventions
+
 **8. Written Documentation related links:**
 
 https://guides.lib.berkeley.edu/how-to-write-good-documentation
