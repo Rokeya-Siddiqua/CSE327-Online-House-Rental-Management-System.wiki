@@ -7,8 +7,11 @@ Four spaces should be used as the unit of indentation. The indentation pattern s
 Indentation used in a loop construct. Four spaces are used for indentation.
 
 for    (   int  i  =  0  ;  i  <  numberOfEmployees  ;   ++i   )
+
 {
+
 totalWages   +=   employee [ i ] . wages   ; 
+
 }
 
 # Naming Conventions:
