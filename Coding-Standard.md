@@ -1,4 +1,6 @@
-# Indentation: Four spaces should be used as the unit of indentation. The indentation pattern should be consistently followed throughout.
+# Indentation: 
+
+Four spaces should be used as the unit of indentation. The indentation pattern should be consistently followed throughout.
 
 ## Example:
 
