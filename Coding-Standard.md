@@ -14,6 +14,8 @@ totalWages   +=   employee [ i ] . wages   ;
 
 }
 
+***
+
 # Naming Conventions:
 
 ## 1. Package Names: 
@@ -142,5 +144,37 @@ totalWages   +=   employee [ i ] . wages   ;
 * Logout.
 
 ***
+
+# Inline Comments:
+
+# Block Comments: 
+
+Block comments are used to provide descriptions of files, methods, data structures and algorithms. It should be used at the beginning of each file.
+
+Documentation comments delimited by /*…*…*/.
+
+## ****For Example,
+
+/* 
+
+* Here is a block comment.
+ 
+*/
+
+## Single-Line & Trailing Comment: 
+
+Short comments can appear on a single line indented to the level of the code that follows.
+
+Documentation comments delimited by /*…..*/.
+
+## For Example,
+
+if (condition) 
+
+{ 
+
+/* Handle the condition. */ 
+
+}
 
 
