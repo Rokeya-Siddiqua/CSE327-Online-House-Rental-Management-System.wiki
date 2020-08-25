@@ -24,7 +24,6 @@ A tenant can search based on keywords such as location, prices, size. A tenant c
 
 A doc comment is written in **HTML** and must precede a class, field, constructor or method declaration. It is made up of two parts -- a description followed by block tags. In this example, the block tags are **@param**, **@return**, and **@see**.
 
-> 
 /**
 * Returns an Image object that can then be painted on the screen.
 * The url argument must specify an absolute <a href="#{@link}">{@link URL}</a>. The name
