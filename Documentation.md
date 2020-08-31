@@ -16,9 +16,9 @@ Javadoc is a tool for generating API documentation in HTML format from doc comme
 
 Follow the steps shows in the YouTube video below to generate documentation using Javadoc (given link)
 
-### [how to generate Javadocs in Android Studio] (https://www.youtube.com/watch?v=sbbPRjNB278)
 
 
+[how to generate Javadocs in Android Studio](https://www.youtube.com/watch?v=sbbPRjNB278)
 
 ***
 
