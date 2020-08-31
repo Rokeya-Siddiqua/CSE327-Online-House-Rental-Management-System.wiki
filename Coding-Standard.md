@@ -209,21 +209,21 @@ Braces should be used to delimit the bodies of conditional statements, control c
 
 ## Acceptable:
 
-for   (    int    j  =   0  ;   j  <   maxNum   ;   ++j    )
+               for   (    int    j  =   0  ;   j  <   maxNum   ;   ++j    )
 
-{ 
+               { 
 
-System.out.printf( “Show the Max number’);
+               System.out.printf( “Show the Max number’);
 
-}
+               }
 
 ## Not Acceptable: 
 
-for   ( int  j= 0; j < maxNum  ;  ++j ){ 
+              for   ( int  j= 0; j < maxNum  ;  ++j ){ 
 
-System.out.printf( “Show the Max number’);
+              System.out.printf( “Show the Max number’);
 
-}
+              }
 
 Braces shall be used even when there is only one statement in the control block.
 
@@ -231,19 +231,19 @@ Braces shall be used even when there is only one statement in the control block.
 
 ## Bad:
 
-if (j == 0) 
+              if (j == 0) 
 
-printf (“j is zero.\n”); 
+              printf (“j is zero.\n”); 
 
 ## Better:
 
-if (j == 0) 
+             if (j == 0) 
 
-{
+             {
 
-printf (“j is zero.\n”); 
+             printf (“j is zero.\n”); 
 
-}
+             }
 
 ***
 
