@@ -91,26 +91,19 @@ A doc comment is written in **HTML** and must precede a class, field, constructo
 
 
 
-## Quick start guideline:
 
-* ### Data format:
-**1.** Under/data/folder you will find three sub-folders named, "Data4Model", "ModelRes" and "Token".
-
-**2.** The data sets are tokenized and results are saved in "Tokens"......
-
-
-* ### How to run the code:
+### How to run the code:
 
 **1.** You can create a new project using Android Studio in the source code folder. Make sure the API version (23) must be same, all the jar files in the lib folder are leaded. Then just run the main file: OnlineHouseRent.xml/OnlineHouseRent.java.
 
 **2.** After opening the Android Studio, you can click on the open project option and load the file in the Android Studio. Then just run the project.
 
-## links to more Documentations:  
+### links to more Documentations:  
 
 [How to write code documentation in javadoc](https://www.oracle.com/technical-resources/articles/java/javadoc-tool.html#examples)
 
 
-## Instructions on how to install the software:
+###  Instructions on how to install the software:
 
 **Step 1:** Configure your smartphone.
 
@@ -147,8 +140,6 @@ functions, APIs, key words/index ect.. technical descriptions of the machinery a
 _we will write it during code writing_
 
 # Project Website:
-
-_give all the links about this project we used already/need to use_
 
 **1. Project idea related links:**
 
