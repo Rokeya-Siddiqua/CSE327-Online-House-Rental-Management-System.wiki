@@ -14,7 +14,9 @@ Javadoc is a tool for generating API documentation in HTML format from doc comme
 
 [How to Write Doc Comments for Javadoc](https://www.oracle.com/technical-resources/articles/java/javadoc-tool.html)
 
-**Requirements for Writing API Specifications -** Standard requirements used when writing the Java 2 Platform Specification. Covers requirements for packages, classes, interfaces, fields and methods to satisfy testable assertions.
+Follow the steps shows in the YouTube video below to generate documentation using Javadoc (given link)
+
+### [how to generate Javadocs in Android Studio] (https://www.youtube.com/watch?v=sbbPRjNB278)
 
 
 
