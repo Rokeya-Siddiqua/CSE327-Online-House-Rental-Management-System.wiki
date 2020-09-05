@@ -52,8 +52,8 @@ Actions
 **8.** Update meeting 3 in slack and Trello and wiki.
 
 **9.** Update code in wiki.
-***
 
+***
 
 | **Action** | **Allocated team member(s)** | **Deadline**|
 | -------- | ------ | ---------- |
@@ -66,4 +66,5 @@ Actions
 | Action-7 |     RS, NI    | 20/09/2020 |
 | Action-8 |     RS, NI    | 20/09/2020 |
 | Action-9 |     RS, NI    | 20/09/2020 |
+
 ***
