@@ -29,7 +29,7 @@
 
 * Then upload it in github wiki within the deadline.
 
-* Update meetings in slack and Trello.
+* Update Meeting 3 in slack and Trello.
 
 
 
