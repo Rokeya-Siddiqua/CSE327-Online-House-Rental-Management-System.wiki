@@ -17,7 +17,7 @@
 
 * Implement the database of house information, user information.
 
-* Display all the data from database.
+* Display all the data in android app portal from database.
 
 * Implement the search for house feature.
 
@@ -25,7 +25,7 @@
 
 * Implement payment and membership feature.
 
-* Select unit testing tool.
+* Unit testing tool will be JUnit.
 
 * Then upload it in github wiki within the deadline.
 
@@ -34,10 +34,12 @@
 
 
 Actions
-===========
-**1.** Crate database for house and user information. 
 
-**2.** Show data to the app.
+***
+
+**1.** Create database and store house and user information. 
+
+**2.** Show data to the android app portal.
 
 **3.** Search for house feature implementing.
 
@@ -47,7 +49,7 @@ Actions
 
 **6.** Membership feature implementing.
 
-**7.** Working on unit testing.
+**7.** Working on unit testing through JUnit tool.
 
 **8.** Update meeting 3 in slack and Trello and wiki.
 
