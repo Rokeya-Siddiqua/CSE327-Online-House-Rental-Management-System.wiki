@@ -95,12 +95,6 @@ A doc comment is written in **HTML** and must precede a class, field, constructo
 
 
 
-### How to run the code:
-
-**1.** You can create a new project using Android Studio in the source code folder. Make sure the API version (23) must be same, all the jar files in the lib folder are leaded. Then just run the main file: OnlineHouseRent.xml/OnlineHouseRent.java.
-
-**2.** After opening the Android Studio, you can click on the open project option and load the file in the Android Studio. Then just run the project.
-
 ### links to more Documentations:  
 
 [How to write code documentation in javadoc](https://www.oracle.com/technical-resources/articles/java/javadoc-tool.html#examples)
@@ -125,8 +119,6 @@ Use caution.
 
 ## Project organization:
 
-_which organization used this software/will use_
-
 Online Rental House Android app portal is an internet portal dedicated to meet every aspect of the consumers needs in the **Real Estate industry**. It is a forum where Property Owners, Brokers, Tenants and Investors can exchange information, quickly, effectively and inexpensively. It features commercial and residential properties for rent and lease the fore properties, rates, locations, property news and also major events and happenings in the genre are the highlights of this portal. 
 
 The portal provides real estate directory for real estate agents, property dealers, builders and potential buyers of property.
@@ -136,11 +128,6 @@ The portal provides real estate directory for real estate agents, property deale
 
 _after the project will be completed, we will record a video about how the beginners can easily understand this app and upload the video_
 
-# Reference Documentation
-
-functions, APIs, key words/index ect.. technical descriptions of the machinery and how to operate it. 
-
-_we will write it during code writing_
 
 # Project Website:
 
