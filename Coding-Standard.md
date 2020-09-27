@@ -77,7 +77,7 @@ Indentation used in a loop construct. Four spaces are used for indentation.
 
  ## Not Acceptable:
 
-* 
+* person.
 	
 ***
 
